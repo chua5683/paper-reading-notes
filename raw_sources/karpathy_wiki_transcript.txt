@@ -1,0 +1,20 @@
+Andrej Karpathy's LLM Wiki Concept (April 2026 Gist)
+
+In traditional Retrieval-Augmented Generation (RAG) systems, there is a major structural inefficiency. When a user asks a question, the system retrieves a few context chunks, feeds them to the LLM to get a temporary answer, and then drops the state. The next time the user asks a similar question or a synthesis-heavy question, the system starts from zero again. The knowledge does not compound.
+
+To address this, Andrej Karpathy proposed the "LLM Wiki" architecture. 
+
+In this pattern:
+- Obsidian is the IDE (the visualization and editing tool where human views the markdown codebase).
+- The LLM is the Programmer (an active agent that edits, compiles, and refines the codebase).
+- The Wiki is the Codebase (a folder structure of cleanly separated markdown files with explicit double-bracket links like [[Denoising-Diffusion-Probabilistic-Models]]).
+
+Instead of dynamically searching raw documents at query time, the system uses a "compiler" workflow:
+1. Ingest: The user saves raw, unformatted, messy notes (PDFs, bookmarks, voice notes) in a "raw_sources" directory.
+2. Compile: An LLM agent parses these raw documents, synthesizes summaries, updates existing entity pages, and adds bidirectional links between concepts.
+3. Query: The user queries a highly optimized, fully pre-linked, structured markdown vault. Since links are pre-computed, multi-hop synthesis queries are dramatically faster and more accurate.
+
+Core tenets of the LLM Wiki:
+- "Compile, Don't Retrieve": Shift the heavy lifting to write-time compilation instead of read-time retrieval.
+- "Compounding Asset": The wiki grows smarter as more papers are added.
+- "Bidirectional Linking": The compiler is strictly mandated to cross-reference related terms, forming an explicit semantic network.

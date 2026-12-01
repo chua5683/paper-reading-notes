@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Obsidian workspace state (keep vault settings, ignore ephemeral layout)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Compiler manifest / caches
+.manifest.json
+*.log

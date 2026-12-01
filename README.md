@@ -1,0 +1,77 @@
+# 📚 Paper Reading Notes — LLM, GenAI & Deep Learning
+
+A structured, topic-organized personal knowledge base of AI/ML research paper notes—built to browse cleanly on **GitHub** and cross-link seamlessly in **Obsidian**.
+
+> **Current Collection:** **33 papers** across **8 topics** + **5 concept deep-dives**  
+> **Starting Curriculum:** [Ilya Sutskever's Top 30 Recommended Papers](./reading-lists/ilya-sutskever-30.md) + [Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)
+
+---
+
+## 🗂️ Browse by Topic
+
+| # | Topic | Focus Areas | Papers | Index |
+| :-: | :--- | :--- | :-: | :--- |
+| 01 | **Foundations & Information Theory** | MDL, Kolmogorov complexity, entropy vs. complexity, universal AI | 6 | [Open Topic](./topics/01-foundations-and-information-theory/README.md) |
+| 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, non-recurrent dropout, Seq2Seq, Pointer Networks, Sets | 6 | [Open Topic](./topics/02-sequence-modeling-and-rnns/README.md) |
+| 03 | **Attention & Transformers** | Bahdanau alignment, Transformer architecture, Annotated Transformer | 3 | [Open Topic](./topics/03-attention-and-transformers/README.md) |
+| 04 | **Computer Vision & CNNs** | CS231n, AlexNet, ResNet, Pre-Activation ResNet v2, Dilated Convs | 5 | [Open Topic](./topics/04-computer-vision-and-cnns/README.md) |
+| 05 | **Memory, Reasoning & Graphs** | Neural Turing Machines, MPNNs, Relation Networks, Relational RNNs | 4 | [Open Topic](./topics/05-memory-reasoning-and-graphs/README.md) |
+| 06 | **Scaling, Systems & LLMs** | GPipe pipeline parallelism, Scaling Laws, GPT-3, Chinchilla | 4 | [Open Topic](./topics/06-scaling-systems-and-llms/README.md) |
+| 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [Open Topic](./topics/07-generative-models-and-diffusion/README.md) |
+| 08 | **Speech & Multimodal Systems** | Deep Speech 2, end-to-end multimodal perception & HPC scaling | 1 | [Open Topic](./topics/08-speech-and-multimodal/README.md) |
+
+---
+
+## 📋 Curated Reading Lists
+
+* **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order and direct links to notes & papers.
+* **[Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)** — Roadmap from nonequilibrium thermodynamics and DDPM/DDIM through LDM, DiT, and SD3 (`3/8` read).
+
+---
+
+## 🧩 Cross-Cutting Concepts
+
+Deep-dive reference notes shared across multiple papers live in [`concepts/`](./concepts/README.md):
+* [Classifier-Free Guidance (CFG)](./concepts/Classifier-Free-Guidance.md)
+* [Cross-Attention](./concepts/Cross-Attention.md)
+* [Latent Diffusion](./concepts/Latent-Diffusion.md)
+* [Perceptual Compression](./concepts/Perceptual-Compression.md)
+* [Post-LDM Developments (2022–2026)](./concepts/Post-LDM-Developments.md)
+
+---
+
+## 📁 Repository Layout
+
+```text
+paper_reading/
+├── README.md                                  # Main GitHub dashboard & topic directory
+├── topics/                                    # Paper notes grouped by research topic
+│   ├── 01-foundations-and-information-theory/
+│   ├── 02-sequence-modeling-and-rnns/
+│   ├── 03-attention-and-transformers/
+│   ├── 04-computer-vision-and-cnns/
+│   ├── 05-memory-reasoning-and-graphs/
+│   ├── 06-scaling-systems-and-llms/
+│   ├── 07-generative-models-and-diffusion/
+│   └── 08-speech-and-multimodal/
+├── reading-lists/                             # Curated curricula & progress checklists
+│   ├── ilya-sutskever-30.md
+│   └── generative-diffusion.md
+├── concepts/                                  # Reusable math & architecture concept notes
+├── templates/                                 # Standard Markdown template for new papers
+│   └── paper-note-template.md
+├── raw_sources/                               # Raw clippings, transcripts, or draft notes
+├── docs/                                      # Knowledge-base specification & guidelines
+│   └── WIKI_SPEC.md
+├── compile_wiki.py                            # Optional Gemini-powered raw-note compiler
+└── recommend_paper.py                         # Picks a random unread paper from reading-lists/
+```
+
+---
+
+## ✍️ Workflow: How to Maintain This Repo
+
+1. **Read & Annotate a Paper:** Open the paper's note under `topics/<topic>/`, fill in the **My Reading Notes & Takeaways** section, set `status: "read"` in the YAML frontmatter, and check off `[x]` in the topic's `README.md` and `reading-lists/`.
+2. **Add a New Paper:** Copy [`templates/paper-note-template.md`](./templates/paper-note-template.md) into the matching `topics/<topic>/` folder (or create a new numbered topic folder like `09-alignment-and-rlhf/`), add a row to that topic's `README.md`, and cross-link related notes.
+3. **Get a Weekly Paper Pick:** Run `python3 recommend_paper.py` to randomly pick your next unread paper from `reading-lists/`.
+4. **Auto-Compile Raw Notes (Optional):** Drop raw highlights or transcripts into `raw_sources/`, set `GEMINI_API_KEY`, and run `python3 compile_wiki.py` to draft structured Markdown notes following [`docs/WIKI_SPEC.md`](./docs/WIKI_SPEC.md).
