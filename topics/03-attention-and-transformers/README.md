@@ -1,6 +1,8 @@
 # 03 — Attention & Transformers
 
 > **Theme:** Breaking the fixed-vector sequence bottleneck via dynamic soft alignment, scaled dot-product multi-head self-attention, and line-by-line Transformer engineering.
+>
+> **Start Here:** [🗺️ Evolution of Attention & Transformers](./EVOLUTION.md)
 
 ## Papers in This Topic
 

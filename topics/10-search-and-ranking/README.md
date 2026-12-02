@@ -1,6 +1,8 @@
 # 10 — Search & Ranking (Seminal & Recent Frontier)
 
 > **Theme:** Learning-to-Rank (LambdaMART), dense bi-encoder retrieval (DPR), learned sparse retrieval (SPLADE), multi-vector late interaction (ColBERTv2), generative indexing (DSI), LLM listwise reranking (RankGPT / RankZephyr), test-time compute reranking (Rank1), and marketplace search engineering blogs.
+>
+> **Start Here:** [🗺️ Evolution of Search & Ranking (BM25 → LambdaMART → Hybrid Neural Retrieval → LLM & Thinking Rerankers)](./EVOLUTION.md)
 
 ## Seminal Foundations & First-Stage Neural Retrieval (2010–2022)
 

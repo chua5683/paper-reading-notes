@@ -9,18 +9,18 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 
 ## 🗂️ Browse by Topic
 
-| # | Topic | Focus Areas | Notes | Index |
-| :-: | :--- | :--- | :-: | :--- |
-| 01 | **Foundations & Information Theory** | MDL, Kolmogorov complexity, entropy vs. complexity, universal AI | 6 | [Open Topic](./topics/01-foundations-and-information-theory/README.md) |
-| 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, non-recurrent dropout, Seq2Seq, Pointer Networks, Sets | 6 | [Open Topic](./topics/02-sequence-modeling-and-rnns/README.md) |
-| 03 | **Attention & Transformers** | Bahdanau alignment, Transformer architecture, Annotated Transformer | 3 | [Open Topic](./topics/03-attention-and-transformers/README.md) |
-| 04 | **Computer Vision & CNNs** | CS231n, AlexNet, ResNet, Pre-Activation ResNet v2, Dilated Convs | 5 | [Open Topic](./topics/04-computer-vision-and-cnns/README.md) |
-| 05 | **Memory, Reasoning & Graphs** | Neural Turing Machines, MPNNs, Relation Networks, Relational RNNs | 4 | [Open Topic](./topics/05-memory-reasoning-and-graphs/README.md) |
-| 06 | **Scaling, Systems & LLMs** | GPipe pipeline parallelism, Scaling Laws, GPT-3, Chinchilla | 4 | [Open Topic](./topics/06-scaling-systems-and-llms/README.md) |
-| 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [Open Topic](./topics/07-generative-models-and-diffusion/README.md) |
-| 08 | **Speech & Multimodal Systems** | Deep Speech 2, end-to-end multimodal perception & HPC scaling | 1 | [Open Topic](./topics/08-speech-and-multimodal/README.md) |
-| 09 | **Recommendation Systems** | YouTube DNN, DIN, SASRec, Monolith, TIGER, TransAct, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [Open Topic](./topics/09-recommendation-systems/README.md) |
-| 10 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [Open Topic](./topics/10-search-and-ranking/README.md) |
+| # | Topic | Focus Areas | Notes | Evolution | Index |
+| :-: | :--- | :--- | :-: | :--- | :--- |
+| 01 | **Foundations & Information Theory** | MDL, Kolmogorov complexity, entropy vs. complexity, universal AI | 6 | [Field Evolution](./topics/01-foundations-and-information-theory/EVOLUTION.md) | [Papers](./topics/01-foundations-and-information-theory/README.md) |
+| 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, non-recurrent dropout, Seq2Seq, Pointer Networks, Sets | 6 | [Field Evolution](./topics/02-sequence-modeling-and-rnns/EVOLUTION.md) | [Papers](./topics/02-sequence-modeling-and-rnns/README.md) |
+| 03 | **Attention & Transformers** | Bahdanau alignment, Transformer architecture, Annotated Transformer | 3 | [Field Evolution](./topics/03-attention-and-transformers/EVOLUTION.md) | [Papers](./topics/03-attention-and-transformers/README.md) |
+| 04 | **Computer Vision & CNNs** | CS231n, AlexNet, ResNet, Pre-Activation ResNet v2, Dilated Convs | 5 | [Field Evolution](./topics/04-computer-vision-and-cnns/EVOLUTION.md) | [Papers](./topics/04-computer-vision-and-cnns/README.md) |
+| 05 | **Memory, Reasoning & Graphs** | Neural Turing Machines, MPNNs, Relation Networks, Relational RNNs | 4 | [Field Evolution](./topics/05-memory-reasoning-and-graphs/EVOLUTION.md) | [Papers](./topics/05-memory-reasoning-and-graphs/README.md) |
+| 06 | **Scaling, Systems & LLMs** | GPipe pipeline parallelism, Scaling Laws, GPT-3, Chinchilla | 4 | [Field Evolution](./topics/06-scaling-systems-and-llms/EVOLUTION.md) | [Papers](./topics/06-scaling-systems-and-llms/README.md) |
+| 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [Field Evolution](./topics/07-generative-models-and-diffusion/EVOLUTION.md) | [Papers](./topics/07-generative-models-and-diffusion/README.md) |
+| 08 | **Speech & Multimodal Systems** | Deep Speech 2, end-to-end multimodal perception & HPC scaling | 1 | [Field Evolution](./topics/08-speech-and-multimodal/EVOLUTION.md) | [Papers](./topics/08-speech-and-multimodal/README.md) |
+| 09 | **Recommendation Systems** | YouTube DNN, DIN, SASRec, Monolith, TIGER, TransAct, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [Field Evolution](./topics/09-recommendation-systems/EVOLUTION.md) | [Papers](./topics/09-recommendation-systems/README.md) |
+| 10 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [Field Evolution](./topics/10-search-and-ranking/EVOLUTION.md) | [Papers](./topics/10-search-and-ranking/README.md) |
 
 ---
 

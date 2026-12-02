@@ -1,6 +1,8 @@
 # 07 — Generative Models & Diffusion
 
 > **Theme:** Latent-variable generative modeling, variational lossy compression, perceptual autoencoders, latent diffusion, Diffusion Transformers (DiT), and Rectified Flow Matching.
+>
+> **Start Here:** [🗺️ Evolution of Generative Models & Diffusion](./EVOLUTION.md)
 
 ## Papers in This Topic
 

@@ -1,6 +1,8 @@
 # 05 — Memory, Reasoning & Graphs
 
 > **Theme:** Differentiable external memory (NTMs), graph message passing (MPNNs), pairwise relational inductive bias (Relation Networks), and self-attending working memory (Relational RNNs).
+>
+> **Start Here:** [🗺️ Evolution of Memory, Reasoning & Graph Neural Networks](./EVOLUTION.md)
 
 ## Papers in This Topic
 

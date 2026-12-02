@@ -1,6 +1,8 @@
 # 04 — Computer Vision & CNNs
 
 > **Theme:** Deep learning engineering fundamentals (CS231n), the GPU breakthrough (AlexNet), residual gradient highways (ResNet & Pre-Activation ResNet v2), and exponential receptive fields via dilated convolutions.
+>
+> **Start Here:** [🗺️ Evolution of Computer Vision & CNNs](./EVOLUTION.md)
 
 ## Papers in This Topic
 

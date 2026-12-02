@@ -1,6 +1,8 @@
 # 09 — Recommendation Systems (Seminal & Recent Frontier)
 
 > **Theme:** From two-stage neural funnels, feature crossing, and target attention to real-time streaming systems, Semantic IDs, trillion-parameter scaling laws, end-to-end generative recommenders, and production industry blogs (2016–2025).
+>
+> **Start Here:** [🗺️ Evolution of Recommendation Systems (Content-Based → CF → Deep Learning → Generative RecSys)](./EVOLUTION.md)
 
 ## Seminal Foundations (2016–2018)
 

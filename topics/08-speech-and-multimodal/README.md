@@ -1,6 +1,8 @@
 # 08 — Speech & Multimodal Systems
 
 > **Theme:** End-to-end multimodal and speech perception systems, HPC-accelerated deep learning iteration, and cross-lingual sequence modeling.
+>
+> **Start Here:** [🗺️ Evolution of Speech & Multimodal Systems](./EVOLUTION.md)
 
 ## Papers in This Topic
 

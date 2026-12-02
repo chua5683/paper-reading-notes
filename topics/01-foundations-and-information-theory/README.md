@@ -1,6 +1,8 @@
 # 01 — Foundations & Information Theory
 
 > **Theme:** Why does deep learning generalize? Compression, Minimum Description Length (MDL), Kolmogorov complexity, entropy vs. apparent complexity, and formal theories of universal intelligence.
+>
+> **Start Here:** [🗺️ Evolution of Foundations & Information Theory](./EVOLUTION.md)
 
 ## Papers in This Topic
 

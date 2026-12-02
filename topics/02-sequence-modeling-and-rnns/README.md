@@ -1,6 +1,8 @@
 # 02 — Sequence Modeling & RNNs
 
 > **Theme:** Autoregressive sequence modeling, gated recurrent highways (LSTMs), non-recurrent dropout, encoder–decoder Seq2Seq, pointer addressing, and learning over unordered sets.
+>
+> **Start Here:** [🗺️ Evolution of Sequence Modeling & RNNs](./EVOLUTION.md)
 
 ## Papers in This Topic
 

@@ -1,6 +1,8 @@
 # 06 — Scaling, Systems & LLMs
 
 > **Theme:** Distributed training systems (pipeline parallelism), empirical power-law scaling laws, emergent in-context learning at 175B scale, and compute-optimal pretraining trade-offs.
+>
+> **Start Here:** [🗺️ Evolution of Scaling, Systems & Large Language Models](./EVOLUTION.md)
 
 ## Papers in This Topic
 
