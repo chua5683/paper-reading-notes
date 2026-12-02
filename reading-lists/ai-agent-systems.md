@@ -10,7 +10,7 @@ A structured curriculum covering modern autonomous AI agent architectures—from
 
 ---
 
-## ✅ Recommended Reading Order (7 Modules)
+## ✅ Recommended Reading Order (10 Modules)
 
 ### 1. Core Loop, Planning & Skill Libraries
 * [ ] **01** — Yao et al. (ICLR 2023) & Schick et al. (NeurIPS 2023) — *[ReAct & Toolformer: Synergizing Reasoning, Acting, and Tool Use](../topics/10-ai-agent-systems/01_ReAct-and-Toolformer-2022-2023.md)* ([arXiv:2210.03629](https://arxiv.org/abs/2210.03629) / [arXiv:2302.04761](https://arxiv.org/abs/2302.04761))
@@ -24,6 +24,11 @@ A structured curriculum covering modern autonomous AI agent architectures—from
 ### 3. Production Orchestration, Context & Harness Engineering
 * [ ] **06** — Wu et al. (2023), Xie et al. (2024) & Anthropic (2025) — *[Multi-Agent Orchestration & Computer-Use Agents: AutoGen, OSWorld & Multi-Agent Research](../topics/10-ai-agent-systems/06_Multi-Agent-and-Computer-Use-Agents-2023-2025.md)* ([arXiv:2308.08155](https://arxiv.org/abs/2308.08155) / [arXiv:2404.07972](https://arxiv.org/abs/2404.07972))
 * [ ] **07** — Yang et al. (2024), Anthropic (2024–25) & OpenAI (2026) — *[SWE-agent, Context Engineering & Harness Engineering (2024–2026)](../topics/10-ai-agent-systems/07_SWE-Agent-Context-and-Harness-Engineering-2024-2026.md)* ([arXiv:2405.15793](https://arxiv.org/abs/2405.15793))
+
+### 4. Recursive Self-Improvement (RSI) & Self-Evolving Agents (2024–2026)
+* [ ] **08** — Hu et al. (ICLR 2025), Google DeepMind (2025) & Sakana AI (2025) — *[Automated Agent Evolution: ADAS, AlphaEvolve & Darwin Gödel Machine](../topics/10-ai-agent-systems/08_Automated-Agent-Evolution-ADAS-AlphaEvolve-and-Darwin-Godel-Machine-2024-2025.md)* ([arXiv:2408.08435](https://arxiv.org/abs/2408.08435) / [arXiv:2505.22954](https://arxiv.org/abs/2505.22954))
+* [ ] **09** — Zhao et al. (2025), Zweiger et al. / MIT (2025) & 2026 Parametric Works — *[Weight & Experience Self-Improvement: AZR, SEAL, Self-Consolidation & Q-Evolve](../topics/10-ai-agent-systems/09_Weight-and-Experience-Self-Improvement-AZR-SEAL-and-Self-Consolidation-2025-2026.md)* ([arXiv:2505.03335](https://arxiv.org/abs/2505.03335) / [arXiv:2506.10943](https://arxiv.org/abs/2506.10943) / [arXiv:2602.01966](https://arxiv.org/abs/2602.01966) / [arXiv:2606.07367](https://arxiv.org/abs/2606.07367))
+* [ ] **10** — Srikanth et al., Yu et al. & 2026 RSI Wave — *[2026 Frontier RSI: Group Evolution (GEA), AIDE², SwarmRSI, Skill∞, Forgetting Audits & SEA Certified Safety Gates](../topics/10-ai-agent-systems/10_2026-Frontier-RSI-Group-Evolution-AIDE2-SkillInf-and-Safety-Gates-2026.md)* ([arXiv:2602.04837](https://arxiv.org/abs/2602.04837) / [arXiv:2607.00871](https://arxiv.org/abs/2607.00871) / [arXiv:2609.26457](https://arxiv.org/abs/2609.26457) / [arXiv:2610.35434](https://arxiv.org/abs/2610.35434))
 
 ---
 

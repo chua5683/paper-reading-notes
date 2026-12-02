@@ -15,6 +15,9 @@
 | 05 | 2023–25 | **Agent Memory Systems** | *MemGPT / Letta* (2023), *A-MEM* (2025) & *Mem0* (2025) | `[ ]` | [Read Note](./05_Agent-Memory-MemGPT-A-MEM-and-Mem0-2023-2025.md) |
 | 06 | 2023–25 | **Multi-Agent & Computer Use** | *AutoGen* (2023), *OSWorld* (NeurIPS 2024) & Anthropic *Multi-Agent Research* (2025) | `[ ]` | [Read Note](./06_Multi-Agent-and-Computer-Use-Agents-2023-2025.md) |
 | 07 | 2024–26 | **Context & Harness Engineering** | *SWE-agent ACI* (2024), Anthropic *Building Effective Agents* & *Context Engineering* (2024–25), OpenAI *Harness Engineering* (2026) & *MCP* | `[ ]` | [Read Note](./07_SWE-Agent-Context-and-Harness-Engineering-2024-2026.md) |
+| 08 | 2024–25 | **Code & Evolutionary RSI** | *ADAS* (ICLR 2025), DeepMind *AlphaEvolve* (2025) & Sakana AI *Darwin Gödel Machine* (2025) | `[ ]` | [Read Note](./08_Automated-Agent-Evolution-ADAS-AlphaEvolve-and-Darwin-Godel-Machine-2024-2025.md) |
+| 09 | 2025–26 | **Weight & Parametric Self-Improvement** | *Absolute Zero Reasoner (AZR)* (2025), MIT *SEAL* (2025), *Self-Consolidation* (2026), *Parametric Memory* (2026) & *Q-Evolve* (2026) | `[ ]` | [Read Note](./09_Weight-and-Experience-Self-Improvement-AZR-SEAL-and-Self-Consolidation-2025-2026.md) |
+| 10 | 2026 | **2026 Frontier RSI & Audits** | *GEA*, *SwarmRSI*, *AIDE²*, *Dream-RSI*, *Skill∞*, *Forgetting/CPE Audits* & *SEA Anytime-Valid Certificates* (2026) | `[ ]` | [Read Note](./10_2026-Frontier-RSI-Group-Evolution-AIDE2-SkillInf-and-Safety-Gates-2026.md) |
 
 ---
 

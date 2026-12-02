@@ -4,7 +4,7 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 
 Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTION.md` → `01_...`, `02_...`, ...) so you can read any field straight from top to bottom.
 
-> **Current Collection:** **64 papers & industry digests** across **11 balanced topics** + **11 field evolution guides** + **5 concept deep-dives**  
+> **Current Collection:** **67 papers & industry digests** across **11 balanced topics** + **11 field evolution guides** + **5 concept deep-dives**  
 > **Curated Curricula:** [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [AI Safety & Guardrails](./reading-lists/ai-safety-and-guardrails.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
 
 ---
@@ -22,7 +22,7 @@ Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTIO
 | 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [00_EVOLUTION](./topics/07-generative-models-and-diffusion/00_EVOLUTION.md) | [Papers](./topics/07-generative-models-and-diffusion/README.md) |
 | 08 | **Recommendation Systems** | YouTube DNN, Wide & Deep/DCN V2, DIN, SASRec, Monolith, TransAct, TIGER, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [00_EVOLUTION](./topics/08-recommendation-systems/00_EVOLUTION.md) | [Papers](./topics/08-recommendation-systems/README.md) |
 | 09 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [00_EVOLUTION](./topics/09-search-and-ranking/00_EVOLUTION.md) | [Papers](./topics/09-search-and-ranking/README.md) |
-| 10 | **AI Agent Systems** | ReAct, Toolformer, Reflexion, Voyager, Agentic RAG (Self-RAG/CRAG/Search-R1), Memory (MemGPT/A-MEM/Mem0), Multi-Agent/OSWorld, SWE-agent/Context & Harness Engineering (Anthropic/OpenAI/MCP) | 7 | [00_EVOLUTION](./topics/10-ai-agent-systems/00_EVOLUTION.md) | [Papers](./topics/10-ai-agent-systems/README.md) |
+| 10 | **AI Agent Systems** | ReAct, Toolformer, Reflexion, Voyager, Agentic RAG (Self-RAG/CRAG/Search-R1), Memory (MemGPT/A-MEM/Mem0), Multi-Agent/OSWorld, SWE-agent/Context & Harness Engineering, **RSI & Self-Evolving Agents** (DGM, AlphaEvolve, AZR, SEAL, GEA, AIDE², Skill∞, SEA 2026) | 10 | [00_EVOLUTION](./topics/10-ai-agent-systems/00_EVOLUTION.md) | [Papers](./topics/10-ai-agent-systems/README.md) |
 | 11 | **AI Safety, Guardrails & Red-Teaming** | Adaptive & Multi-Turn Attacks (GCG/Crescendo/Attacker Moves 2nd), Multimodal Attacks & HarmBench/StrongREJECT/XSTest, Llama Guard 1–4, LlamaFirewall, ShieldGemma 1–2, WildGuard, Constitutional Classifiers++, Deliberative Alignment, CaMeL | 5 | [00_EVOLUTION](./topics/11-ai-safety-guardrails-and-red-teaming/00_EVOLUTION.md) | [Papers](./topics/11-ai-safety-guardrails-and-red-teaming/README.md) |
 
 ---
@@ -31,7 +31,7 @@ Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTIO
 
 * **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order.
 * **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 19 seminal & 2022–2025 frontier papers and industry engineering blogs (`0/19` read).
-* **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 7 modules covering ReAct, Agentic RAG, Memory, Multi-Agent/OSWorld, and Context & Harness Engineering (`0/7` read).
+* **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 10 modules covering ReAct, Agentic RAG, Memory, Multi-Agent/OSWorld, Context & Harness Engineering, and **2024–2026 RSI / Self-Evolving Agents** (`0/10` read).
 * **[AI Safety, Guardrails & Red-Teaming](./reading-lists/ai-safety-and-guardrails.md)** — 5 modules covering offensive adaptive/multimodal red-teaming, open guardrails, Constitutional Classifiers++, and CaMeL (`0/5` read).
 * **[Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)** — Roadmap from thermodynamics & DDPM/DDIM through LDM, DiT, and SD3 (`3/8` read).
 

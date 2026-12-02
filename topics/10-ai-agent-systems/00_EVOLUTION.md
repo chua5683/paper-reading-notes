@@ -13,6 +13,7 @@ flowchart TD
     C --> D["4. Agentic RAG & RL Deep Research<br/>(Self-RAG, CRAG, Search-R1 2023–25)"]
     D --> E["5. Persistent Multi-Tier Agent Memory<br/>(MemGPT/Letta, A-MEM, Mem0, Memory-R1 2023–25)"]
     E --> F["6. Multi-Agent, Computer-Use & Harness Engineering<br/>(AutoGen, OSWorld, SWE-agent ACI, Anthropic Context Eng., MCP, OpenAI Harness 2024–26)"]
+    F --> G["7. Recursive Self-Improvement & Self-Evolving Agents<br/>(ADAS, AlphaEvolve, DGM, AZR, SEAL, GEA, AIDE², Skill∞, SEA 2024–26)"]
 ```
 
 *(For offensive red-teaming, guardrails, and architectural security of AI agents, see [Topic 11 — Evolution of AI Safety, Guardrails & Red-Teaming](../11-ai-safety-guardrails-and-red-teaming/00_EVOLUTION.md).)*
@@ -48,6 +49,13 @@ flowchart TD
   * **Context & Harness Engineering (`Anthropic 2024–25`, `OpenAI 2026`):** Fight context rot via just-in-time retrieval, compaction, external scratchpads (`NOTES.md`), repo-as-system-of-record (`AGENTS.md`), and fast deterministic feedback loops (compilers, linters, test suites, execution hooks)!
 * **In This Repo:** [06 — Multi-Agent & Computer-Use Agents](./06_Multi-Agent-and-Computer-Use-Agents-2023-2025.md), [07 — SWE-agent, Context & Harness Engineering](./07_SWE-Agent-Context-and-Harness-Engineering-2024-2026.md).
 
+## Era 7 — Recursive Self-Improvement (RSI) & Self-Evolving Agents (2024–2026)
+* **Core Idea:** Close the loop so the agent itself evolves its own **code harness, weights, skills, and group strategies** across tasks:
+  * **Code & Evolutionary Self-Modification (`ADAS` 2024, `AlphaEvolve` & `Darwin Gödel Machine` 2025):** Replace hand-crafted agent scaffolds with LLM-driven code mutations validated by automated benchmarks and Darwinian open-ended archives.
+  * **Zero-Data Self-Play & Weight/Parametric Consolidation (`AZR`, `SEAL` 2025 → `Self-Consolidation`, `Parametric Memory`, `Q-Evolve` 2026):** Generate verifiable self-play curricula with zero human data, emit self-edits for weight updates, and consolidate bloated textual memories into compact learnable parameters.
+  * **2026 Collective, Meta-Recursive & Certified Evolution (`GEA`, `SwarmRSI`, `AIDE²`, `Dream-RSI`, `Skill∞`, `SEA` 2026):** Shift from isolated tree lineages to experience-sharing swarms and second-order meta-skill recursion—tempered by 2026 scientific audits exposing **unfaithful reflections**, **non-parametric forgetting (`CPE`)**, and enforcing **anytime-valid statistical safety gates (`SEA`)**!
+* **In This Repo:** [08 — ADAS, AlphaEvolve & Darwin Gödel Machine](./08_Automated-Agent-Evolution-ADAS-AlphaEvolve-and-Darwin-Godel-Machine-2024-2025.md), [09 — AZR, SEAL, Self-Consolidation & Q-Evolve](./09_Weight-and-Experience-Self-Improvement-AZR-SEAL-and-Self-Consolidation-2025-2026.md), [10 — 2026 Frontier RSI: GEA, AIDE², Skill∞ & Certified Safety Gates](./10_2026-Frontier-RSI-Group-Evolution-AIDE2-SkillInf-and-Safety-Gates-2026.md).
+
 ---
 
 ## 📊 Quick Comparison
@@ -59,7 +67,8 @@ flowchart TD
 | **3. Agentic RAG** | Adaptive, corrective & RL search | Self-RAG, CRAG, Search-R1 | Multi-hop verified research | Latency & untrusted web data |
 | **4. Agent Memory** | Virtual context & graph consolidation | MemGPT, A-MEM, Mem0, Memory-R1 | Cross-session memory at low cost | Stale recall & memory poisoning |
 | **5. Multi-Agent & GUI** | Subagent fan-out & desktop control | AutoGen, OSWorld, Anthropic Research | Parallel exploration; real OS apps | 15× token cost; tightly coupled edits |
-| **6. Harness Engineering** | ACI tools, compaction, linters, MCP | SWE-agent, Anthropic, OpenAI Harness | Multi-hour autonomous reliability | Eval coverage & security boundaries |
+| **6. Harness Engineering** | ACI tools, compaction, linters, MCP | SWE-agent, Anthropic, OpenAI Harness | Multi-hour autonomous reliability | Manual harness maintenance |
+| **7. RSI & Self-Evolution** | Code/weight/swarm self-modification | DGM, AlphaEvolve, AZR, SEAL, GEA, AIDE², Skill∞, SEA | Automated scaffold, weight & skill evolution | Reward hacking, forgetting & certified safety |
 
 ---
 
