@@ -26,7 +26,7 @@ By performing diffusion in the latent space $z = \mathcal{E}(x)$, the generative
 
 ## 🔗 Connections & Implementations
 
-* **Core Architecture:** Introduced in [LDM-2022](../topics/07-generative-models-and-diffusion/LDM-2022.md) (Stable Diffusion).
+* **Core Architecture:** Introduced in [LDM-2022](../topics/07-generative-models-and-diffusion/02_LDM-2022.md) (Stable Diffusion).
 * **Speed Ups:** Because the latent space has a smaller spatial dimension (e.g., $64 \times 64$ instead of $512 \times 512$), sampling using deterministic schemes like DDIM (2020) can generate highly detailed images in fractions of a second on standard consumer GPUs.
 * **Predecessors:** Inherits the core mathematical formulation of DDPM (2020).
 * **See also:** [Perceptual Compression](./Perceptual-Compression.md) (stage-1 autoencoder) and [Cross-Attention Mechanism](./Cross-Attention.md) (conditioning).

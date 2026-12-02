@@ -27,7 +27,7 @@ In Latent Diffusion Models (LDMs), cross-attention layers are integrated through
 
 ## 🔗 Connections & Implementations
 
-* **Core Integration:** Described as a major innovation in [LDM-2022](../topics/07-generative-models-and-diffusion/LDM-2022.md) (Stable Diffusion).
+* **Core Integration:** Described as a major innovation in [LDM-2022](../topics/07-generative-models-and-diffusion/02_LDM-2022.md) (Stable Diffusion).
 * **Text-to-Image Foundation:** Allows the seamless integration of pre-trained models like **CLIP** or **T5** as text encoders.
 * **ControlNet:** Cross-attention layers are also the primary targets utilized by auxiliary models like **ControlNet** to influence spatial structure.
-* **See also:** [Latent Diffusion](./Latent-Diffusion.md), [Classifier-Free Guidance](./Classifier-Free-Guidance.md), and [Attention Is All You Need](../topics/03-attention-and-transformers/Attention-Is-All-You-Need-2017.md).
+* **See also:** [Latent Diffusion](./Latent-Diffusion.md), [Classifier-Free Guidance](./Classifier-Free-Guidance.md), and [Attention Is All You Need](../topics/03-attention-and-transformers/02_Attention-Is-All-You-Need-2017.md).

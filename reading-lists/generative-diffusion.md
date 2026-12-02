@@ -18,11 +18,11 @@ If you want to study systematically, read these papers in this conceptual order:
    * *Status:* Stub summary below. Learn how deterministic sampling achieves 20-50x speedups.
 3. **The Conditioning: Classifier-Free Diffusion Guidance (CFG)**
    * *Status:* Read [Classifier-Free Guidance (CFG)](../concepts/Classifier-Free-Guidance.md) concept page to understand text-to-image steering.
-4. **The Latent Jump:** [LDM-2022 (Stable Diffusion)](../topics/07-generative-models-and-diffusion/LDM-2022.md)
+4. **The Latent Jump:** [LDM-2022 (Stable Diffusion)](../topics/07-generative-models-and-diffusion/02_LDM-2022.md)
    * *Status:* **Fully Compiled.** Understand perceptual compression and cross-attention mechanisms.
-5. **The Transformer Shift:** [DiT-2023 (Diffusion Transformers)](../topics/07-generative-models-and-diffusion/DiT-2023.md)
+5. **The Transformer Shift:** [DiT-2023 (Diffusion Transformers)](../topics/07-generative-models-and-diffusion/03_DiT-2023.md)
    * *Status:* **Fully Compiled.** Understand the scaling laws of shifting from U-Nets to ViT patches.
-6. **The Current State-of-the-Art:** [SD3-2024 (Stable Diffusion 3)](../topics/07-generative-models-and-diffusion/SD3-2024.md)
+6. **The Current State-of-the-Art:** [SD3-2024 (Stable Diffusion 3)](../topics/07-generative-models-and-diffusion/04_SD3-2024.md)
    * *Status:* **Fully Compiled.** Understand MMDiT joint text-image sequences and Rectified Flow Matching.
 
 ---
@@ -50,10 +50,10 @@ If you want to study systematically, read these papers in this conceptual order:
 * **DOI:** [10.48550/arxiv.2105.05233](https://arxiv.org/abs/2105.05233)
 
 ### 🎨 [x] Rombach et al. (2022) — *High-Resolution Image Synthesis with Latent Diffusion Models*
-* **Core Review:** Read [LDM-2022 Note](../topics/07-generative-models-and-diffusion/LDM-2022.md).
+* **Core Review:** Read [LDM-2022 Note](../topics/07-generative-models-and-diffusion/02_LDM-2022.md).
 
 ### 🧩 [x] Peebles & Xie (2023) — *Scalable Diffusion Models with Transformers*
-* **Core Review:** Read [DiT-2023 Note](../topics/07-generative-models-and-diffusion/DiT-2023.md).
+* **Core Review:** Read [DiT-2023 Note](../topics/07-generative-models-and-diffusion/03_DiT-2023.md).
 
 ### 🏆 [x] Esser et al. (2024) — *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis*
-* **Core Review:** Read [SD3-2024 Note](../topics/07-generative-models-and-diffusion/SD3-2024.md).
+* **Core Review:** Read [SD3-2024 Note](../topics/07-generative-models-and-diffusion/04_SD3-2024.md).

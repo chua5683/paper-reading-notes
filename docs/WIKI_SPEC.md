@@ -20,14 +20,17 @@ This document defines the schema, guidelines, and behavioral specs for the AI ag
 ```text
 paper_reading/
 ├── README.md                 # GitHub landing page & topic dashboard
-├── topics/                   # Paper reading notes organized by topic (01-... through 08-...)
+├── topics/                   # Paper reading notes organized by topic (01-... through 11-...)
+│   └── <topic>/
+│       ├── 00_EVOLUTION.md   # Field progression guide & Mermaid roadmap
+│       ├── 01_...md          # Paper notes prefixed in recommended reading order
+│       └── README.md         # Topic reading-order table
 ├── reading-lists/            # Curated curricula & reading progress checklists
 ├── concepts/                 # Mathematical formulas, core terms, and architectures
 ├── templates/                # Standard Markdown templates for new paper notes
+├── scripts/                  # Automation & validation scripts (recommend, compile, validate)
 ├── raw_sources/              # Immutable raw inputs (PDFs, notes, transcripts, clippings)
-├── docs/WIKI_SPEC.md         # This specifications file (the compiler guidelines)
-├── compile_wiki.py           # Optional Gemini-powered compiler script
-└── recommend_paper.py        # Picks an unread paper from reading-lists/
+└── docs/WIKI_SPEC.md         # This specifications file (the compiler guidelines)
 ```
 
 ---

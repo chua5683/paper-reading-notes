@@ -32,7 +32,7 @@ Connect this paper's insights to modern architectures, training recipes, or open
 ---
 
 ## ⛓️ Connections & Further Reading
-* **Predecessors:** `[Related Paper](../03-attention-and-transformers/Attention-Is-All-You-Need-2017.md)`
+* **Predecessors:** `[Related Paper](../03-attention-and-transformers/02_Attention-Is-All-You-Need-2017.md)`
 * **Successors / Related:** `[Related Concept](../../concepts/Cross-Attention.md)`
 
 ---

@@ -26,6 +26,6 @@ The key goal of perceptual compression is to strip away high-frequency, impercep
 
 ## 🔗 Connections & Implementations
 
-* **Introduction:** Implemented as a core contribution in [LDM-2022](../topics/07-generative-models-and-diffusion/LDM-2022.md) (Stable Diffusion).
+* **Introduction:** Implemented as a core contribution in [LDM-2022](../topics/07-generative-models-and-diffusion/02_LDM-2022.md) (Stable Diffusion).
 * **Downstream Use:** Once trained, the weights of the autoencoder are frozen. The diffusion model (U-Net) is then trained purely in this latent space, reducing spatial processing costs by a factor of 64 ($8 \times 8$).
 * **See also:** [Latent Diffusion](./Latent-Diffusion.md) for how generative denoising operates on these compressed latents.

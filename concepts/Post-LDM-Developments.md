@@ -65,13 +65,13 @@ Denoising traditionally required 20-50 steps using solvers like DDIM (2020) or D
 
 ## 🏆 6. Multimodal Transformers: SD3 & Flux.1 (2024)
 The current state-of-the-art in open-weights image generation is represented by two model families that combine Flow Matching and Diffusion Transformers:
-* **Stable Diffusion 3 (SD3)** (Stability AI, 2024): Utilizes a **Multimodal Diffusion Transformer (MMDiT)**. Unlike previous models where text and image latents were treated separately, MMDiT treats text tokens (from T5-XXL and dual CLIPs) and image latent patches symmetrically, allowing bidirectional feature flow. See [SD3-2024](../topics/07-generative-models-and-diffusion/SD3-2024.md).
+* **Stable Diffusion 3 (SD3)** (Stability AI, 2024): Utilizes a **Multimodal Diffusion Transformer (MMDiT)**. Unlike previous models where text and image latents were treated separately, MMDiT treats text tokens (from T5-XXL and dual CLIPs) and image latent patches symmetrically, allowing bidirectional feature flow. See [SD3-2024](../topics/07-generative-models-and-diffusion/04_SD3-2024.md).
 * **Flux.1** (Black Forest Labs, August 2024): Created by the original research team behind Stable Diffusion 1.5 and LDM. Flux.1 is a **12B parameter flow-matching transformer**. It represents the current apex of open-source text-to-image synthesis, correcting historical weaknesses in rendering human hands, fine text legibility, and complex composition prompts.
 
 ---
 
 ## 🔗 Connections in This Repo
-* Built directly on the latent manifold principles established in [LDM-2022](../topics/07-generative-models-and-diffusion/LDM-2022.md).
+* Built directly on the latent manifold principles established in [LDM-2022](../topics/07-generative-models-and-diffusion/02_LDM-2022.md).
 * Relies on the prompt steerability enabled by [Cross-Attention](./Cross-Attention.md).
 * Leverages prompt scaling dynamics from [Classifier-Free Guidance](./Classifier-Free-Guidance.md).
-* Transformer scaling backbone explored in [DiT-2023](../topics/07-generative-models-and-diffusion/DiT-2023.md).
+* Transformer scaling backbone explored in [DiT-2023](../topics/07-generative-models-and-diffusion/03_DiT-2023.md).

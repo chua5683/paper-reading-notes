@@ -30,5 +30,5 @@ $$\tilde{\epsilon}_\theta(z_t, c) = (1 + w)\epsilon_\theta(z_t, c) - w\epsilon_\
 ## 🔗 Connections & Implementations
 
 * **Introduction:** First proposed in *Classifier-Free Diffusion Guidance* (Ho & Salimans, 2022).
-* **Core Application:** Serves as the primary prompt scaling controller in [LDM-2022](../topics/07-generative-models-and-diffusion/LDM-2022.md) (Stable Diffusion) text-to-image pipelines.
+* **Core Application:** Serves as the primary prompt scaling controller in [LDM-2022](../topics/07-generative-models-and-diffusion/02_LDM-2022.md) (Stable Diffusion) text-to-image pipelines.
 * **See also:** [Cross-Attention Mechanism](./Cross-Attention.md) for how the conditioning $c$ is mathematically injected.
