@@ -23,6 +23,7 @@
 | 06 | 2023 | *LLM Listwise Reranking: RankGPT & RankZephyr* | Sun et al. / Pradeep, Jimmy Lin et al. | `[ ]` | [Read Note](./06_RankGPT-and-RankZephyr-LLM-Reranking-2023.md) |
 | 07 | 2025 | *Rank1: Test-Time Compute for Reranking in Information Retrieval* | Weller et al. (Johns Hopkins) | `[ ]` | [Read Note](./07_Rank1-Test-Time-Compute-Reranking-2025.md) |
 | 08 | 2019–25 | *Industry Search Ranking Case Studies & Engineering Blogs* (Airbnb, Google DCN V2, DoorDash) | Airbnb, Google, DoorDash | `[ ]` | [Read Digest](./08_Industry-Search-Ranking-Airbnb-DoorDash-Blogs.md) |
+| 09 | 2026 | **2026 Frontier:** *Agentic-R, AgentIR Reasoning Retrieval, Deep Research IR & Production ColPali* | Microsoft Research, Ai et al. | `[ ]` | [Read Note](./09_2026-Frontier-Agentic-Search-Deep-Research-IR-and-ColPali-Scale-2026.md) |
 
 ---
 

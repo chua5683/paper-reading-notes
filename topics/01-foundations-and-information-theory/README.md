@@ -14,6 +14,7 @@
 | 04 | 1993 | *Keeping Neural Networks Simple by Minimizing the Description Length of the Weights* | Hinton & van Camp | `[ ]` | [Read Note](./04_Keeping-Neural-Networks-Simple-MDL-1993.md) |
 | 05 | 2017 | *Kolmogorov Complexity and Algorithmic Randomness (p. 434+)* | Shen, Uspensky, Vereshchagin | `[ ]` | [Read Note](./05_Kolmogorov-Complexity-and-Algorithmic-Randomness-2017.md) |
 | 06 | 2008 | *Machine Super Intelligence* | Shane Legg | `[ ]` | [Read Note](./06_Machine-Super-Intelligence-2008.md) |
+| 07 | 2025–26 | **2026 Frontier:** *Compression, Trajectory MDL, Singular Learning Theory & Kolmogorov Scaling* | Yang, Wan, Pan et al. | `[ ]` | [Read Note](./07_2026-Frontier-Compression-MDL-SLT-and-Kolmogorov-Scaling-2025-2026.md) |
 
 ---
 

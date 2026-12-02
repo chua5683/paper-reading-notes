@@ -18,7 +18,7 @@ A curated roadmap bridging classic industrial foundations with **2022–2025 fro
 
 ---
 
-## ✅ Recommendation Systems Checklist (11 Items)
+## ✅ Recommendation Systems Checklist (12 Items)
 
 ### Seminal Foundations
 * [ ] Covington et al. (2016) — *[Deep Neural Networks for YouTube Recommendations](../topics/08-recommendation-systems/01_YouTube-DNN-2016.md)* ([Google Research](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/))
@@ -34,10 +34,11 @@ A curated roadmap bridging classic industrial foundations with **2022–2025 fro
 * [ ] Zhang et al. / Meta AI (2024) — *[Wukong: Towards a Scaling Law for Large-Scale Recommendation](../topics/08-recommendation-systems/09_Meta-Wukong-Scaling-Law-2024.md)* ([arXiv:2403.02545](https://arxiv.org/abs/2403.02545))
 * [ ] Deng, Zhou et al. / Kuaishou (2025) — *[OneRec: Unifying Retrieve and Rank with Generative Recommender and Iterative Preference Alignment](../topics/08-recommendation-systems/10_Kuaishou-OneRec-2025.md)* ([arXiv:2502.18965](https://arxiv.org/abs/2502.18965))
 * [ ] Netflix, Meta, LinkedIn & Eugene Yan (2024–2025) — *[Notable Industry Engineering Blogs in RecSys (Netflix Foundation Model, Meta Andromeda, LinkedIn LiGNN, System Design for Discovery)](../topics/08-recommendation-systems/11_Industry-Blogs-RecSys-2024-2025.md)*
+* [ ] Kuaishou, Pinterest & 2026 RecSys Wave (2026) — *[2026 Frontier: OneRec-V2 (8B Lazy Decoder), PinRec, GainReason & Conversational RecSys](../topics/08-recommendation-systems/12_2026-Frontier-OneRecV2-PinRec-Reasoning-and-Conversational-RecSys-2026.md)* ([arXiv:2605.21987](https://arxiv.org/abs/2605.21987) / [arXiv:2611.25606](https://arxiv.org/abs/2611.25606))
 
 ---
 
-## ✅ Search & Ranking Checklist (8 Items)
+## ✅ Search & Ranking Checklist (9 Items)
 
 ### Seminal Foundations & Neural Retrieval
 * [ ] Burges / Microsoft Research (2010) — *[From RankNet to LambdaRank to LambdaMART: An Overview](../topics/09-search-and-ranking/01_Learning-to-Rank-LambdaMART-2010.md)* ([MSR-TR-2010-82](https://www.microsoft.com/en-us/research/publication/from-ranknet-to-lambdarank-to-lambdamart-an-overview/))
@@ -50,6 +51,7 @@ A curated roadmap bridging classic industrial foundations with **2022–2025 fro
 * [ ] Sun et al. & Pradeep et al. (2023) — *[LLM Listwise Reranking: RankGPT & RankZephyr](../topics/09-search-and-ranking/06_RankGPT-and-RankZephyr-LLM-Reranking-2023.md)* ([arXiv:2304.09542](https://arxiv.org/abs/2304.09542) / [arXiv:2312.02724](https://arxiv.org/abs/2312.02724))
 * [ ] Weller et al. / Johns Hopkins (2025) — *[Rank1: Test-Time Compute for Reranking in Information Retrieval](../topics/09-search-and-ranking/07_Rank1-Test-Time-Compute-Reranking-2025.md)* ([arXiv:2502.18418](https://arxiv.org/abs/2502.18418))
 * [ ] Airbnb, Google & DoorDash (2019–2025) — *[Industry Search Ranking Case Studies & Engineering Blogs (Airbnb Search, Google DCN V2, DoorDash Search)](../topics/09-search-and-ranking/08_Industry-Search-Ranking-Airbnb-DoorDash-Blogs.md)*
+* [ ] Microsoft Research, Ai et al. (2026) — *[2026 Frontier: Agentic-R, AgentIR Reasoning Retrieval, Deep Research IR & Production ColPali](../topics/09-search-and-ranking/09_2026-Frontier-Agentic-Search-Deep-Research-IR-and-ColPali-Scale-2026.md)* ([arXiv:2601.11888](https://arxiv.org/abs/2601.11888) / [arXiv:2603.04384](https://arxiv.org/abs/2603.04384) / [arXiv:2611.17726](https://arxiv.org/abs/2611.17726))
 
 ---
 

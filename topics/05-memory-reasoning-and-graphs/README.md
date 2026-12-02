@@ -12,6 +12,7 @@
 | 02 | 2017 | *Neural Message Passing for Quantum Chemistry (MPNN)* | Gilmer et al. | `[ ]` | [Read Note](./02_Neural-Message-Passing-MPNN-2017.md) |
 | 03 | 2017 | *A Simple Neural Network Module for Relational Reasoning* | Santoro et al. | `[ ]` | [Read Note](./03_Relation-Networks-2017.md) |
 | 04 | 2018 | *Relational Recurrent Neural Networks* | Santoro et al. | `[ ]` | [Read Note](./04_Relational-RNNs-2018.md) |
+| 05 | 2025–26 | **2026 Frontier:** *Titans/MIRAS Test-Time Memory, COCONUT/RiM Latent Reasoning & Graph Foundation Models* | Behrouz et al., ICML 2026 | `[ ]` | [Read Note](./05_2026-Frontier-Neural-Memory-Titans-Latent-Reasoning-and-GFMs-2025-2026.md) |
 
 ---
 

@@ -4,8 +4,8 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 
 Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTION.md` → `01_...`, `02_...`, ...) so you can read any field straight from top to bottom.
 
-> **Current Collection:** **67 papers & industry digests** across **11 balanced topics** + **11 field evolution guides** + **5 concept deep-dives**  
-> **Curated Curricula:** [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [AI Safety & Guardrails](./reading-lists/ai-safety-and-guardrails.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
+> **Current Collection:** **77 papers & industry digests** across **11 balanced topics** + **11 field evolution guides** + **5 concept deep-dives**  
+> **Curated Curricula:** [🚀 2026 Frontier](./reading-lists/frontier-2026.md) | [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [AI Safety & Guardrails](./reading-lists/ai-safety-and-guardrails.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
 
 ---
 
@@ -13,26 +13,27 @@ Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTIO
 
 | # | Topic | Focus Areas | Notes | Evolution | Index |
 | :-: | :--- | :--- | :-: | :--- | :--- |
-| 01 | **Foundations & Information Theory** | Complexodynamics, MDL, Kolmogorov complexity, universal AI | 6 | [00_EVOLUTION](./topics/01-foundations-and-information-theory/00_EVOLUTION.md) | [Papers](./topics/01-foundations-and-information-theory/README.md) |
-| 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, non-recurrent dropout, Seq2Seq, Pointer Networks, Sets | 6 | [00_EVOLUTION](./topics/02-sequence-modeling-and-rnns/00_EVOLUTION.md) | [Papers](./topics/02-sequence-modeling-and-rnns/README.md) |
-| 03 | **Attention & Transformers** | Bahdanau alignment, Transformer architecture, Annotated Transformer | 3 | [00_EVOLUTION](./topics/03-attention-and-transformers/00_EVOLUTION.md) | [Papers](./topics/03-attention-and-transformers/README.md) |
-| 04 | **Vision, Speech & Perception** | CS231n, AlexNet, ResNet, ResNet v2, Dilated Convs, Deep Speech 2 | 6 | [00_EVOLUTION](./topics/04-vision-speech-and-perception/00_EVOLUTION.md) | [Papers](./topics/04-vision-speech-and-perception/README.md) |
-| 05 | **Memory, Reasoning & Graphs** | Neural Turing Machines, MPNNs, Relation Networks, Relational RNNs | 4 | [00_EVOLUTION](./topics/05-memory-reasoning-and-graphs/00_EVOLUTION.md) | [Papers](./topics/05-memory-reasoning-and-graphs/README.md) |
-| 06 | **Scaling, Systems & LLMs** | GPipe pipeline parallelism, Scaling Laws, GPT-3, Chinchilla | 4 | [00_EVOLUTION](./topics/06-scaling-systems-and-llms/00_EVOLUTION.md) | [Papers](./topics/06-scaling-systems-and-llms/README.md) |
-| 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [00_EVOLUTION](./topics/07-generative-models-and-diffusion/00_EVOLUTION.md) | [Papers](./topics/07-generative-models-and-diffusion/README.md) |
-| 08 | **Recommendation Systems** | YouTube DNN, Wide & Deep/DCN V2, DIN, SASRec, Monolith, TransAct, TIGER, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [00_EVOLUTION](./topics/08-recommendation-systems/00_EVOLUTION.md) | [Papers](./topics/08-recommendation-systems/README.md) |
-| 09 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [00_EVOLUTION](./topics/09-search-and-ranking/00_EVOLUTION.md) | [Papers](./topics/09-search-and-ranking/README.md) |
-| 10 | **AI Agent Systems** | ReAct, Toolformer, Reflexion, Voyager, Agentic RAG (Self-RAG/CRAG/Search-R1), Memory (MemGPT/A-MEM/Mem0), Multi-Agent/OSWorld, SWE-agent/Context & Harness Engineering, **RSI & Self-Evolving Agents** (DGM, AlphaEvolve, AZR, SEAL, GEA, AIDE², Skill∞, SEA 2026) | 10 | [00_EVOLUTION](./topics/10-ai-agent-systems/00_EVOLUTION.md) | [Papers](./topics/10-ai-agent-systems/README.md) |
-| 11 | **AI Safety, Guardrails & Red-Teaming** | Adaptive & Multi-Turn Attacks (GCG/Crescendo/Attacker Moves 2nd), Multimodal Attacks & HarmBench/StrongREJECT/XSTest, Llama Guard 1–4, LlamaFirewall, ShieldGemma 1–2, WildGuard, Constitutional Classifiers++, Deliberative Alignment, CaMeL | 5 | [00_EVOLUTION](./topics/11-ai-safety-guardrails-and-red-teaming/00_EVOLUTION.md) | [Papers](./topics/11-ai-safety-guardrails-and-red-teaming/README.md) |
+| 01 | **Foundations & Information Theory** | Complexodynamics, MDL, Kolmogorov complexity, universal AI, 2026 Trajectory MDL & SLT | 7 | [00_EVOLUTION](./topics/01-foundations-and-information-theory/00_EVOLUTION.md) | [Papers](./topics/01-foundations-and-information-theory/README.md) |
+| 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, Seq2Seq, Pointer Networks, Sets, 2026 Mamba-3, Gated DeltaNet & TTT | 7 | [00_EVOLUTION](./topics/02-sequence-modeling-and-rnns/00_EVOLUTION.md) | [Papers](./topics/02-sequence-modeling-and-rnns/README.md) |
+| 03 | **Attention & Transformers** | Bahdanau, Transformer, Annotated Transformer, 2026 FlashAttention-4, DeepSeek mHC & Engram | 4 | [00_EVOLUTION](./topics/03-attention-and-transformers/00_EVOLUTION.md) | [Papers](./topics/03-attention-and-transformers/README.md) |
+| 04 | **Vision, Speech & Perception** | CS231n, AlexNet, ResNet/v2, Dilated Convs, Deep Speech 2, 2026 OmniAgent, HALO VLA & Speech-Omni-Lite | 7 | [00_EVOLUTION](./topics/04-vision-speech-and-perception/00_EVOLUTION.md) | [Papers](./topics/04-vision-speech-and-perception/README.md) |
+| 05 | **Memory, Reasoning & Graphs** | NTM, MPNN, Relation Nets, Relational RNNs, 2026 Titans/MIRAS, COCONUT/RiM & GraphBFF | 5 | [00_EVOLUTION](./topics/05-memory-reasoning-and-graphs/00_EVOLUTION.md) | [Papers](./topics/05-memory-reasoning-and-graphs/README.md) |
+| 06 | **Scaling, Systems & LLMs** | GPipe, Scaling Laws, GPT-3, Chinchilla, 2026 Policy of Thoughts (Online Test-Time RL) & Overthinking | 5 | [00_EVOLUTION](./topics/06-scaling-systems-and-llms/00_EVOLUTION.md) | [Papers](./topics/06-scaling-systems-and-llms/README.md) |
+| 07 | **Generative Models & Diffusion** | VLAE, LDM, DiT, SD3, 2026 Improved MeanFlow (1-Step), FS-DFM Diffusion LMs & FlowWM World Models | 5 | [00_EVOLUTION](./topics/07-generative-models-and-diffusion/00_EVOLUTION.md) | [Papers](./topics/07-generative-models-and-diffusion/README.md) |
+| 08 | **Recommendation Systems** | YouTube DNN, Wide & Deep/DCN V2, DIN, SASRec, Monolith, TransAct, TIGER, HSTU, Wukong, OneRec, 2026 OneRec-V2 & PinRec | 12 | [00_EVOLUTION](./topics/08-recommendation-systems/00_EVOLUTION.md) | [Papers](./topics/08-recommendation-systems/README.md) |
+| 09 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1, 2026 Agentic-R, AgentIR & Production ColPali | 9 | [00_EVOLUTION](./topics/09-search-and-ranking/00_EVOLUTION.md) | [Papers](./topics/09-search-and-ranking/README.md) |
+| 10 | **AI Agent Systems** | ReAct, Reflexion, Voyager, Agentic RAG, Memory, Multi-Agent/OSWorld, Harness Engineering, 2026 RSI (DGM, AlphaEvolve, AZR, SEAL, GEA, AIDE², Skill∞, SEA) | 10 | [00_EVOLUTION](./topics/10-ai-agent-systems/00_EVOLUTION.md) | [Papers](./topics/10-ai-agent-systems/README.md) |
+| 11 | **AI Safety, Guardrails & Red-Teaming** | Adaptive/Multi-Turn & Multimodal Attacks, HarmBench/StrongREJECT/XSTest, Llama Guard 1–4, ShieldGemma, Constitutional Classifiers++, CaMeL, 2026 ETUDE/TRIAD/EVOLVE | 6 | [00_EVOLUTION](./topics/11-ai-safety-guardrails-and-red-teaming/00_EVOLUTION.md) | [Papers](./topics/11-ai-safety-guardrails-and-red-teaming/README.md) |
 
 ---
 
 ## 📋 Curated Reading Lists
 
+* **[🚀 2026 Frontier Across All 11 Topics](./reading-lists/frontier-2026.md)** — Web-verified 2026 breakthroughs spanning every field (`0/11` read).
 * **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order.
-* **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 19 seminal & 2022–2025 frontier papers and industry engineering blogs (`0/19` read).
+* **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 21 seminal & 2022–2026 frontier papers and industry engineering blogs (`0/21` read).
 * **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 10 modules covering ReAct, Agentic RAG, Memory, Multi-Agent/OSWorld, Context & Harness Engineering, and **2024–2026 RSI / Self-Evolving Agents** (`0/10` read).
-* **[AI Safety, Guardrails & Red-Teaming](./reading-lists/ai-safety-and-guardrails.md)** — 5 modules covering offensive adaptive/multimodal red-teaming, open guardrails, Constitutional Classifiers++, and CaMeL (`0/5` read).
+* **[AI Safety, Guardrails & Red-Teaming](./reading-lists/ai-safety-and-guardrails.md)** — 6 modules covering offensive adaptive/multimodal red-teaming, open guardrails, Constitutional Classifiers++, CaMeL, and 2026 tool-update/closed-loop defenses (`0/6` read).
 * **[Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)** — Roadmap from thermodynamics & DDPM/DDIM through LDM, DiT, and SD3 (`3/8` read).
 
 ---
@@ -66,6 +67,7 @@ paper_reading/
 │   ├── 10-ai-agent-systems/
 │   └── 11-ai-safety-guardrails-and-red-teaming/
 ├── reading-lists/                                  # Curated curricula & progress checklists
+│   ├── frontier-2026.md
 │   ├── ilya-sutskever-30.md
 │   ├── recsys-and-search-ranking.md
 │   ├── ai-agent-systems.md

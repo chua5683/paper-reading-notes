@@ -14,6 +14,7 @@
 | 04 | 2014 | *Sequence to Sequence Learning with Neural Networks* | Sutskever, Vinyals, Le | `[ ]` | [Read Note](./04_Seq2Seq-Learning-2014.md) |
 | 05 | 2015 | *Pointer Networks* | Vinyals, Fortunato, Jaitly | `[ ]` | [Read Note](./05_Pointer-Networks-2015.md) |
 | 06 | 2015 | *Order Matters: Sequence to Sequence for Sets* | Vinyals, Bengio, Kudlur | `[ ]` | [Read Note](./06_Order-Matters-Seq2Seq-for-Sets-2015.md) |
+| 07 | 2025–26 | **2026 Frontier:** *Mamba-3 (ICLR 2026), Gated DeltaNet Hybrids & Practical Test-Time Training* | Lahoti, Dao, Gu et al. | `[ ]` | [Read Note](./07_2026-Frontier-Linear-Recurrence-Mamba3-Gated-DeltaNet-and-TTT-2025-2026.md) |
 
 ---
 
