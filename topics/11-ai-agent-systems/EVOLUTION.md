@@ -59,12 +59,14 @@ flowchart TD
   * **Harness Engineering (`OpenAI 2026`):** Repo-as-system-of-record (`AGENTS.md`), fast deterministic feedback loops (compilers, architectural linters, automated tests), trace-driven evals, and pre/post-execution hooks that let autonomous agents run reliably for hours!
 * **In This Repo:** [SWE-agent, Context & Harness Engineering (2024–2026)](./SWE-Agent-Context-and-Harness-Engineering-2024-2026.md), [Multi-Agent & Computer-Use Agents](./Multi-Agent-and-Computer-Use-Agents-2023-2025.md).
 
-## Era 7 — Guardrail Classifiers, Reasoning Safety & Security by Design (2023–2026)
-* **Core Idea:** Autonomous agents combine private data, external untrusted content, and side-effecting tools—requiring a **3-layer defense-in-depth stack** against both universal jailbreaks and **Indirect Prompt Injection** (Greshake et al., 2023):
-  1. **Model-Level Reasoning & Privilege (`Instruction Hierarchy` 2024, `Deliberative Alignment` Dec 2024):** Train LLMs to prioritize System > User > Tool outputs and explicitly deliberate over written safety specs inside their CoT trace before responding.
-  2. **External Guardrail Classifiers & Cascades (`Llama Guard 1–4`, `ShieldGemma 1–2`, `WildGuard`, `NeMo Guardrails`, `LlamaFirewall`, `Constitutional Classifiers++` Jan 2026):** Evolved from single-pass text moderators to multimodal/edge classifiers, real-time agent CoT & code firewalls (`PromptGuard 2 + AlignmentCheck + CodeShield`), and **activation-probe + exchange-classifier cascades** achieving **40× lower compute** with **0.05% over-refusal**!
-  3. **Systems-Level Security by Design (`AgentDojo` 2024, `CaMeL` 2025):** Separates a **Privileged LLM** (control flow from trusted user prompt only) from a **Quarantined LLM** (untrusted data parsing with zero tools) backed by **capability-tagged provenance policies**—preventing control-flow hijacking and data exfiltration *by architecture*!
-* **In This Repo:** [Guardrail Models & Agent Firewalls (Llama Guard, ShieldGemma, LlamaFirewall, WildGuard, NeMo)](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md), [Constitutional Classifiers++ & Deliberative Alignment (2024–2026)](./Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md), [Agent Safety, Prompt Injection & CaMeL](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md).
+## Era 7 — Adversarial Red-Teaming, Guardrail Classifiers & Security by Design (2023–2026)
+* **Core Idea:** Autonomous agents combine private data, external untrusted content, multimodal inputs, and side-effecting tools—driving an intense **offense vs. defense arms race**:
+  * **Escalating Attack Surface:** Progressed from static prompts (`Jailbroken`, `GCG`) to long-context/multi-turn escalation (`Many-Shot`, `Crescendo`), **continuous/typographic multimodal jailbreaks** (`Carlini 2023`, `FigStep`, `MM-SafetyBench`), and **defense-aware adaptive attacks** (*The Attacker Moves Second*, Oct 2025—bypassing 12 published defenses with >90% ASR!), evaluated rigorously via `HarmBench`, `StrongREJECT`, `JailbreakBench`, and `XSTest` (over-refusal).
+  * **3-Layer Defense-in-Depth Stack:**
+    1. **Model-Level Reasoning & Privilege (`Instruction Hierarchy` 2024, `Deliberative Alignment` Dec 2024):** Train LLMs to prioritize System > User > Tool outputs and explicitly deliberate over written safety specs inside their CoT trace.
+    2. **External Guardrail Classifiers & Cascades (`Llama Guard 1–4`, `ShieldGemma 1–2`, `WildGuard`, `NeMo Guardrails`, `LlamaFirewall`, `Constitutional Classifiers++` Jan 2026):** Multimodal/edge moderators, real-time agent CoT & code firewalls (`PromptGuard 2 + AlignmentCheck + CodeShield`), and **activation-probe + full-exchange cascades** (**40× lower compute**, **0.05% over-refusal**).
+    3. **Systems-Level Security by Design (`AgentDojo` 2024, `CaMeL` 2025):** Separates a **Privileged LLM** (control flow from trusted user prompt only) from a **Quarantined LLM** (untrusted data parsing with zero tools) backed by **capability-tagged provenance policies**—preventing control-flow hijacking and data exfiltration *by architecture*!
+* **In This Repo:** [Adaptive & Multi-Turn Attacks](./Adaptive-and-Multi-Turn-Jailbreak-Attacks-2023-2025.md), [Multimodal Attacks & Harmful-Request Benchmarks](./Multimodal-Attacks-and-Harmful-Request-Benchmarks-2023-2025.md), [Guardrail Models & Agent Firewalls](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md), [Constitutional Classifiers++ & Deliberative Alignment](./Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md), [Agent Safety, Prompt Injection & CaMeL](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md).
 
 ---
 
@@ -77,8 +79,8 @@ flowchart TD
 | **3. Agentic RAG** | Adaptive, corrective & RL search | Self-RAG, CRAG, Search-R1 | Multi-hop verified research | Latency & untrusted web data |
 | **4. Agent Memory** | Virtual context & graph consolidation | MemGPT, A-MEM, Mem0, Memory-R1 | Cross-session continuity at low token cost | Memory poisoning & stale recall |
 | **5. Harness & Context Eng.** | ACI tools, compaction, linters, MCP | SWE-agent, Anthropic, OpenAI Harness | Multi-hour autonomous reliability | Eval coverage & multi-agent coordination |
-| **6. Guardrails & Classifiers** | Moderation, probes & runtime firewalls | Llama Guard 1–4, ShieldGemma, LlamaFirewall, CC++ | 40× cheaper cascades; CoT & multimodal checks | Adaptive jailbreaks & over-refusal tuning |
-| **7. Agent Security by Design** | Privilege lattice & control/data split | Instruction Hierarchy, Deliberative Align., CaMeL | Provable control-flow & exfiltration defense | Utility vs. security in open web browsing |
+| **6. Red-Teaming & Evals** | Adaptive, multi-turn & multimodal attacks | GCG, Crescendo, Attacker Moves 2nd, FigStep, StrongREJECT, XSTest | Exposed weak static evals & over-refusals | Attackers continuously adapt faster than patches |
+| **7. Guardrails & Security** | Cascades, probes & control/data split | Llama Guard 1–4, ShieldGemma, LlamaFirewall, CC++, CaMeL | 40× cheaper cascades; architectural isolation | Utility vs. security in open web/GUI agents |
 
 ---
 

@@ -48,6 +48,7 @@ Together, **Deliberative Alignment** (native model-level safety reasoning), **Co
 ---
 
 ## ⛓️ Connections & Further Reading
+* **Adversarial Attacks & Red-Teaming Benchmarks:** [Adaptive & Multi-Turn Jailbreak Attacks](./Adaptive-and-Multi-Turn-Jailbreak-Attacks-2023-2025.md), [Multimodal Attacks & Harmful-Request Benchmarks](./Multimodal-Attacks-and-Harmful-Request-Benchmarks-2023-2025.md)
 * **Open-Weights Guardrail Ecosystem:** [Guardrail Models & Agent Firewalls (Llama Guard, ShieldGemma, WildGuard, NeMo)](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md)
 * **Prompt-Injection Defense by Design:** [Agent Safety: Indirect Prompt Injection, Instruction Hierarchy & CaMeL](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md)
 * **Test-Time Reasoning Parallel in Search:** [Rank1: Test-Time Compute for Reranking](../10-search-and-ranking/Rank1-Test-Time-Compute-Reranking-2025.md)

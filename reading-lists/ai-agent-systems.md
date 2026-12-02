@@ -19,7 +19,7 @@ A structured curriculum covering the full stack of modern autonomous AI agents�
 
 ---
 
-## ✅ Complete AI Agent Systems Checklist (10 Thematic Modules)
+## ✅ Complete AI Agent Systems Checklist (12 Thematic Modules)
 
 ### 1. Foundations: Tool Use, Reflection & Skill Libraries
 * [ ] Yao et al. (ICLR 2023) & Schick et al. (NeurIPS 2023) — *[ReAct & Toolformer: Synergizing Reasoning, Acting, and Tool Use](../topics/11-ai-agent-systems/ReAct-and-Toolformer-2022-2023.md)* ([arXiv:2210.03629](https://arxiv.org/abs/2210.03629) / [arXiv:2302.04761](https://arxiv.org/abs/2302.04761))
@@ -38,6 +38,10 @@ A structured curriculum covering the full stack of modern autonomous AI agents�
 * [ ] Greshake et al. (2023), Wallace et al. (2024) & Debenedetti, Carlini, Tramèr et al. (2024–25) — *[AI Agent Safety: Indirect Prompt Injection, Instruction Hierarchy, AgentDojo & CaMeL](../topics/11-ai-agent-systems/Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md)* ([arXiv:2302.12173](https://arxiv.org/abs/2302.12173) / [arXiv:2404.13208](https://arxiv.org/abs/2404.13208) / [arXiv:2406.13352](https://arxiv.org/abs/2406.13352) / [arXiv:2503.18813](https://arxiv.org/abs/2503.18813))
 * [ ] Meta PurpleLlama, Google DeepMind, AllenAI & NVIDIA (2023–25) — *[Guardrail Models & Agent Firewalls: Llama Guard 1–4, LlamaFirewall, ShieldGemma 1–2, WildGuard & NeMo](../topics/11-ai-agent-systems/Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md)* ([arXiv:2312.06674](https://arxiv.org/abs/2312.06674) / [arXiv:2505.03574](https://arxiv.org/abs/2505.03574) / [arXiv:2407.21772](https://arxiv.org/abs/2407.21772) / [arXiv:2504.01081](https://arxiv.org/abs/2504.01081))
 * [ ] Anthropic & OpenAI (2024–26) — *[Frontier Safety Defenses: Constitutional Classifiers, Constitutional Classifiers++ & Deliberative Alignment](../topics/11-ai-agent-systems/Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md)* ([arXiv:2501.18837](https://arxiv.org/abs/2501.18837) / [arXiv:2601.04603](https://arxiv.org/abs/2601.04603) / [arXiv:2412.16339](https://arxiv.org/abs/2412.16339))
+
+### 5. Adversarial Red-Teaming, Multimodal Attacks & Harmful-Request Benchmarks
+* [ ] Wei, Zou, Carlini, Nasr, Andriushchenko, Russinovich & Tramèr (2023–25) — *[Adaptive, Universal & Multi-Turn Jailbreak Attacks: Jailbroken, GCG, Many-Shot, Crescendo & The Attacker Moves Second](../topics/11-ai-agent-systems/Adaptive-and-Multi-Turn-Jailbreak-Attacks-2023-2025.md)* ([arXiv:2307.15043](https://arxiv.org/abs/2307.15043) / [arXiv:2404.02151](https://arxiv.org/abs/2404.02151) / [arXiv:2510.09023](https://arxiv.org/abs/2510.09023))
+* [ ] Carlini, Qi, Gong, Mazeika, Souly & Röttger (2023–25) — *[Multimodal Attacks & Harmful-Request / Over-Refusal Benchmarks: FigStep, MM-SafetyBench, HarmBench, StrongREJECT, JailbreakBench & XSTest](../topics/11-ai-agent-systems/Multimodal-Attacks-and-Harmful-Request-Benchmarks-2023-2025.md)* ([arXiv:2306.15447](https://arxiv.org/abs/2306.15447) / [arXiv:2402.04249](https://arxiv.org/abs/2402.04249) / [arXiv:2402.10260](https://arxiv.org/abs/2402.10260) / [arXiv:2308.01263](https://arxiv.org/abs/2308.01263))
 
 ---
 
