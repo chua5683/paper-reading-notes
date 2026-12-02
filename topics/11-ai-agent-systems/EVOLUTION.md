@@ -13,7 +13,7 @@ flowchart TD
     C --> D["4. Agentic RAG & Deep Research<br/>(Self-RAG, CRAG, Search-R1 RL Search 2023–25)"]
     D --> E["5. Persistent Multi-Tier Agent Memory<br/>(MemGPT/Letta, A-MEM, Mem0, Memory-R1 2023–25)"]
     E --> F["6. Context & Harness Engineering + Multi-Agent<br/>(SWE-agent ACI, Anthropic Context Eng., MCP, OpenAI Harness Eng. 2024–26)"]
-    F --> G["7. Agentic Safety & Security by Design<br/>(Indirect Prompt Injection, Instruction Hierarchy, AgentDojo, CaMeL 2023–26)"]
+    F --> G["7. Guardrails, Frontier Classifiers & Security by Design<br/>(Llama Guard 1–4, ShieldGemma, LlamaFirewall, Constitutional Classifiers++, CaMeL 2023–26)"]
 ```
 
 ---
@@ -59,12 +59,12 @@ flowchart TD
   * **Harness Engineering (`OpenAI 2026`):** Repo-as-system-of-record (`AGENTS.md`), fast deterministic feedback loops (compilers, architectural linters, automated tests), trace-driven evals, and pre/post-execution hooks that let autonomous agents run reliably for hours!
 * **In This Repo:** [SWE-agent, Context & Harness Engineering (2024–2026)](./SWE-Agent-Context-and-Harness-Engineering-2024-2026.md), [Multi-Agent & Computer-Use Agents](./Multi-Agent-and-Computer-Use-Agents-2023-2025.md).
 
-## Era 7 — Agentic AI Safety & Security by Design (2023–2026)
-* **Core Idea:** Autonomous agents combine private data, external untrusted content, and real-world side-effecting tools—making **Indirect Prompt Injection** (Greshake et al., 2023) a critical systems vulnerability!
-  * **Model-Level Alignment (`Instruction Hierarchy`, OpenAI 2024):** Train LLMs to prioritize System > User > Tool outputs—helpful, but still probabilistic.
-  * **Dynamic Security Benchmarking (`AgentDojo`, 2024):** Jointly measures task utility and attack success rate across realistic multi-tool workflows.
-  * **Systems-Level Security by Design (`CaMeL`, Google DeepMind 2025):** Separates a **Privileged LLM** (control flow from trusted user prompt only) from a **Quarantined LLM** (untrusted data parsing with zero tools) backed by **capability-tagged provenance policies**—preventing control-flow hijacking and data exfiltration *by architecture*, alongside OS sandboxing and human approval gates!
-* **In This Repo:** [Agent Safety, Prompt Injection & CaMeL (2023–2025)](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md).
+## Era 7 — Guardrail Classifiers, Reasoning Safety & Security by Design (2023–2026)
+* **Core Idea:** Autonomous agents combine private data, external untrusted content, and side-effecting tools—requiring a **3-layer defense-in-depth stack** against both universal jailbreaks and **Indirect Prompt Injection** (Greshake et al., 2023):
+  1. **Model-Level Reasoning & Privilege (`Instruction Hierarchy` 2024, `Deliberative Alignment` Dec 2024):** Train LLMs to prioritize System > User > Tool outputs and explicitly deliberate over written safety specs inside their CoT trace before responding.
+  2. **External Guardrail Classifiers & Cascades (`Llama Guard 1–4`, `ShieldGemma 1–2`, `WildGuard`, `NeMo Guardrails`, `LlamaFirewall`, `Constitutional Classifiers++` Jan 2026):** Evolved from single-pass text moderators to multimodal/edge classifiers, real-time agent CoT & code firewalls (`PromptGuard 2 + AlignmentCheck + CodeShield`), and **activation-probe + exchange-classifier cascades** achieving **40× lower compute** with **0.05% over-refusal**!
+  3. **Systems-Level Security by Design (`AgentDojo` 2024, `CaMeL` 2025):** Separates a **Privileged LLM** (control flow from trusted user prompt only) from a **Quarantined LLM** (untrusted data parsing with zero tools) backed by **capability-tagged provenance policies**—preventing control-flow hijacking and data exfiltration *by architecture*!
+* **In This Repo:** [Guardrail Models & Agent Firewalls (Llama Guard, ShieldGemma, LlamaFirewall, WildGuard, NeMo)](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md), [Constitutional Classifiers++ & Deliberative Alignment (2024–2026)](./Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md), [Agent Safety, Prompt Injection & CaMeL](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md).
 
 ---
 
@@ -77,7 +77,8 @@ flowchart TD
 | **3. Agentic RAG** | Adaptive, corrective & RL search | Self-RAG, CRAG, Search-R1 | Multi-hop verified research | Latency & untrusted web data |
 | **4. Agent Memory** | Virtual context & graph consolidation | MemGPT, A-MEM, Mem0, Memory-R1 | Cross-session continuity at low token cost | Memory poisoning & stale recall |
 | **5. Harness & Context Eng.** | ACI tools, compaction, linters, MCP | SWE-agent, Anthropic, OpenAI Harness | Multi-hour autonomous reliability | Eval coverage & multi-agent coordination |
-| **6. Agent Safety** | Sandboxing & control/data isolation | Instruction Hierarchy, AgentDojo, CaMeL | Architectural prompt-injection defense | Utility vs. security in open web browsing |
+| **6. Guardrails & Classifiers** | Moderation, probes & runtime firewalls | Llama Guard 1–4, ShieldGemma, LlamaFirewall, CC++ | 40× cheaper cascades; CoT & multimodal checks | Adaptive jailbreaks & over-refusal tuning |
+| **7. Agent Security by Design** | Privilege lattice & control/data split | Instruction Hierarchy, Deliberative Align., CaMeL | Provable control-flow & exfiltration defense | Utility vs. security in open web browsing |
 
 ---
 

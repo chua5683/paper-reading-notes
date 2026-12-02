@@ -19,7 +19,7 @@ A structured curriculum covering the full stack of modern autonomous AI agents�
 
 ---
 
-## ✅ Complete AI Agent Systems Checklist (8 Thematic Modules)
+## ✅ Complete AI Agent Systems Checklist (10 Thematic Modules)
 
 ### 1. Foundations: Tool Use, Reflection & Skill Libraries
 * [ ] Yao et al. (ICLR 2023) & Schick et al. (NeurIPS 2023) — *[ReAct & Toolformer: Synergizing Reasoning, Acting, and Tool Use](../topics/11-ai-agent-systems/ReAct-and-Toolformer-2022-2023.md)* ([arXiv:2210.03629](https://arxiv.org/abs/2210.03629) / [arXiv:2302.04761](https://arxiv.org/abs/2302.04761))
@@ -34,8 +34,10 @@ A structured curriculum covering the full stack of modern autonomous AI agents�
 * [ ] Wu et al. (2023), Xie et al. (2024) & Anthropic (2025) — *[Multi-Agent Orchestration & Computer-Use Agents: AutoGen, OSWorld & Multi-Agent Research](../topics/11-ai-agent-systems/Multi-Agent-and-Computer-Use-Agents-2023-2025.md)* ([arXiv:2308.08155](https://arxiv.org/abs/2308.08155) / [arXiv:2404.07972](https://arxiv.org/abs/2404.07972))
 * [ ] Yang et al. (2024), Anthropic (2024–25) & OpenAI (2026) — *[SWE-agent, Context Engineering & Harness Engineering (2024–2026)](../topics/11-ai-agent-systems/SWE-Agent-Context-and-Harness-Engineering-2024-2026.md)* ([arXiv:2405.15793](https://arxiv.org/abs/2405.15793))
 
-### 4. AI Agent Safety & Prompt-Injection Defense
+### 4. AI Agent Safety, Guardrails & Prompt-Injection Defense
 * [ ] Greshake et al. (2023), Wallace et al. (2024) & Debenedetti, Carlini, Tramèr et al. (2024–25) — *[AI Agent Safety: Indirect Prompt Injection, Instruction Hierarchy, AgentDojo & CaMeL](../topics/11-ai-agent-systems/Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md)* ([arXiv:2302.12173](https://arxiv.org/abs/2302.12173) / [arXiv:2404.13208](https://arxiv.org/abs/2404.13208) / [arXiv:2406.13352](https://arxiv.org/abs/2406.13352) / [arXiv:2503.18813](https://arxiv.org/abs/2503.18813))
+* [ ] Meta PurpleLlama, Google DeepMind, AllenAI & NVIDIA (2023–25) — *[Guardrail Models & Agent Firewalls: Llama Guard 1–4, LlamaFirewall, ShieldGemma 1–2, WildGuard & NeMo](../topics/11-ai-agent-systems/Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md)* ([arXiv:2312.06674](https://arxiv.org/abs/2312.06674) / [arXiv:2505.03574](https://arxiv.org/abs/2505.03574) / [arXiv:2407.21772](https://arxiv.org/abs/2407.21772) / [arXiv:2504.01081](https://arxiv.org/abs/2504.01081))
+* [ ] Anthropic & OpenAI (2024–26) — *[Frontier Safety Defenses: Constitutional Classifiers, Constitutional Classifiers++ & Deliberative Alignment](../topics/11-ai-agent-systems/Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md)* ([arXiv:2501.18837](https://arxiv.org/abs/2501.18837) / [arXiv:2601.04603](https://arxiv.org/abs/2601.04603) / [arXiv:2412.16339](https://arxiv.org/abs/2412.16339))
 
 ---
 

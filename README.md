@@ -2,7 +2,7 @@
 
 A structured, topic-organized personal knowledge base of AI/ML research paper notes—built to browse cleanly on **GitHub** and cross-link seamlessly in **Obsidian**.
 
-> **Current Collection:** **60 papers & industry digests** across **11 topics** + **11 field evolution guides** + **5 concept deep-dives**  
+> **Current Collection:** **62 papers & industry digests** across **11 topics** + **11 field evolution guides** + **5 concept deep-dives**  
 > **Curated Curricula:** [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
 
 ---
@@ -21,7 +21,7 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 | 08 | **Speech & Multimodal Systems** | Deep Speech 2, end-to-end multimodal perception & HPC scaling | 1 | [Field Evolution](./topics/08-speech-and-multimodal/EVOLUTION.md) | [Papers](./topics/08-speech-and-multimodal/README.md) |
 | 09 | **Recommendation Systems** | YouTube DNN, DIN, SASRec, Monolith, TIGER, TransAct, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [Field Evolution](./topics/09-recommendation-systems/EVOLUTION.md) | [Papers](./topics/09-recommendation-systems/README.md) |
 | 10 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [Field Evolution](./topics/10-search-and-ranking/EVOLUTION.md) | [Papers](./topics/10-search-and-ranking/README.md) |
-| 11 | **AI Agent Systems** | ReAct, Toolformer, Reflexion, Voyager, Agentic RAG (Self-RAG/CRAG/Search-R1), Memory (MemGPT/A-MEM/Mem0), Context & Harness Engineering (SWE-agent/Anthropic/OpenAI/MCP), Agent Safety (CaMeL) | 8 | [Field Evolution](./topics/11-ai-agent-systems/EVOLUTION.md) | [Papers](./topics/11-ai-agent-systems/README.md) |
+| 11 | **AI Agent Systems** | ReAct, Toolformer, Reflexion, Voyager, Agentic RAG (Self-RAG/CRAG/Search-R1), Memory (MemGPT/A-MEM/Mem0), Context & Harness Engineering (SWE-agent/Anthropic/OpenAI/MCP), Guardrails & Safety (Llama Guard 1–4, ShieldGemma, LlamaFirewall, Constitutional Classifiers++, CaMeL) | 10 | [Field Evolution](./topics/11-ai-agent-systems/EVOLUTION.md) | [Papers](./topics/11-ai-agent-systems/README.md) |
 
 ---
 
@@ -29,7 +29,7 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 
 * **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order and direct links to notes & papers.
 * **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 19 seminal & 2022–2025 frontier papers and industry engineering blogs across RecSys and Search (`0/19` read).
-* **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 8 thematic modules spanning ReAct, Agentic RAG, Memory, Context & Harness Engineering, Multi-Agent/OSWorld, and Prompt-Injection Safety (`0/8` read).
+* **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 10 thematic modules spanning ReAct, Agentic RAG, Memory, Context & Harness Engineering, Guardrails (`Llama Guard`, `ShieldGemma`, `Constitutional Classifiers++`), and Prompt-Injection Safety (`0/10` read).
 * **[Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)** — Roadmap from nonequilibrium thermodynamics and DDPM/DDIM through LDM, DiT, and SD3 (`3/8` read).
 
 ---

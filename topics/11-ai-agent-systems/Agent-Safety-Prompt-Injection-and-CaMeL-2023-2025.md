@@ -46,6 +46,8 @@ In production agent harnesses, **defense-in-depth** requires combining all four 
 ---
 
 ## ⛓️ Connections & Further Reading
+* **External Guardrail Classifiers & Firewalls:** [Guardrail Models & Agent Firewalls (Llama Guard, LlamaFirewall, ShieldGemma, WildGuard, NeMo)](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md)
+* **Frontier Universal Jailbreak & Reasoning Defenses:** [Constitutional Classifiers++ & Deliberative Alignment (2024–2026)](./Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md)
 * **Where Security Hooks Live:** [SWE-agent, Context & Harness Engineering](./SWE-Agent-Context-and-Harness-Engineering-2024-2026.md)
 * **High-Risk Attack Surfaces:** [Agentic RAG](./Agentic-RAG-Self-RAG-CRAG-and-Search-R1-2023-2025.md), [Agent Memory Systems (Memory Poisoning)](./Agent-Memory-MemGPT-A-MEM-and-Mem0-2023-2025.md), [Computer-Use Agents](./Multi-Agent-and-Computer-Use-Agents-2023-2025.md)
 

@@ -16,6 +16,8 @@
 | 6 | 2023–25 | **Multi-Agent & Computer Use** | *AutoGen* (2023), *OSWorld* (NeurIPS 2024) & Anthropic *Multi-Agent Research* (2025) | `[ ]` | [Read Note](./Multi-Agent-and-Computer-Use-Agents-2023-2025.md) |
 | 7 | 2024–26 | **Context & Harness Engineering** | *SWE-agent ACI* (2024), Anthropic *Building Effective Agents* & *Context Engineering* (2024–25), OpenAI *Harness Engineering* (2026) & *MCP* | `[ ]` | [Read Note](./SWE-Agent-Context-and-Harness-Engineering-2024-2026.md) |
 | 8 | 2023–25 | **AI Agent Safety & Security** | *Indirect Prompt Injection* (2023), *Instruction Hierarchy* (2024), *AgentDojo* (2024) & DeepMind *CaMeL* (2025) | `[ ]` | [Read Note](./Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md) |
+| 9 | 2023–25 | **Guardrail Models & Firewalls** | *Llama Guard 1–4*, *LlamaFirewall* (2025), *ShieldGemma 1–2* (2024–25), *WildGuard* (2024) & *NeMo Guardrails* (2023) | `[ ]` | [Read Note](./Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md) |
+| 10 | 2024–26 | **Frontier Safety Classifiers** | Anthropic *Constitutional Classifiers* (2025) & *Constitutional Classifiers++* (2026), OpenAI *Deliberative Alignment* (2024) | `[ ]` | [Read Note](./Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md) |
 
 ---
 
