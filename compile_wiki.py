@@ -39,6 +39,7 @@ TOPIC_FOLDERS = [
     "08-speech-and-multimodal",
     "09-recommendation-systems",
     "10-search-and-ranking",
+    "11-ai-agent-systems",
 ]
 
 
