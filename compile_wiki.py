@@ -37,6 +37,8 @@ TOPIC_FOLDERS = [
     "06-scaling-systems-and-llms",
     "07-generative-models-and-diffusion",
     "08-speech-and-multimodal",
+    "09-recommendation-systems",
+    "10-search-and-ranking",
 ]
 
 

@@ -2,14 +2,14 @@
 
 A structured, topic-organized personal knowledge base of AI/ML research paper notes—built to browse cleanly on **GitHub** and cross-link seamlessly in **Obsidian**.
 
-> **Current Collection:** **33 papers** across **8 topics** + **5 concept deep-dives**  
-> **Starting Curriculum:** [Ilya Sutskever's Top 30 Recommended Papers](./reading-lists/ilya-sutskever-30.md) + [Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)
+> **Current Collection:** **52 papers & industry digests** across **10 topics** + **5 concept deep-dives**  
+> **Curated Curricula:** [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
 
 ---
 
 ## 🗂️ Browse by Topic
 
-| # | Topic | Focus Areas | Papers | Index |
+| # | Topic | Focus Areas | Notes | Index |
 | :-: | :--- | :--- | :-: | :--- |
 | 01 | **Foundations & Information Theory** | MDL, Kolmogorov complexity, entropy vs. complexity, universal AI | 6 | [Open Topic](./topics/01-foundations-and-information-theory/README.md) |
 | 02 | **Sequence Modeling & RNNs** | RNNs, LSTMs, non-recurrent dropout, Seq2Seq, Pointer Networks, Sets | 6 | [Open Topic](./topics/02-sequence-modeling-and-rnns/README.md) |
@@ -19,12 +19,15 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 | 06 | **Scaling, Systems & LLMs** | GPipe pipeline parallelism, Scaling Laws, GPT-3, Chinchilla | 4 | [Open Topic](./topics/06-scaling-systems-and-llms/README.md) |
 | 07 | **Generative Models & Diffusion** | Variational Lossy Autoencoder, Latent Diffusion (LDM), DiT, SD3 | 4 | [Open Topic](./topics/07-generative-models-and-diffusion/README.md) |
 | 08 | **Speech & Multimodal Systems** | Deep Speech 2, end-to-end multimodal perception & HPC scaling | 1 | [Open Topic](./topics/08-speech-and-multimodal/README.md) |
+| 09 | **Recommendation Systems** | YouTube DNN, DIN, SASRec, Monolith, TIGER, TransAct, Meta HSTU & Wukong, Kuaishou OneRec, Netflix/Meta/LinkedIn blogs | 11 | [Open Topic](./topics/09-recommendation-systems/README.md) |
+| 10 | **Search & Ranking** | LambdaMART, DPR, SPLADE v2, ColBERTv2, DSI, RankGPT/RankZephyr, Rank1 (2025), Airbnb/Google/DoorDash blogs | 8 | [Open Topic](./topics/10-search-and-ranking/README.md) |
 
 ---
 
 ## 📋 Curated Reading Lists
 
 * **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order and direct links to notes & papers.
+* **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 19 seminal & 2022–2025 frontier papers and industry engineering blogs across RecSys and Search (`0/19` read).
 * **[Generative Diffusion Syllabus](./reading-lists/generative-diffusion.md)** — Roadmap from nonequilibrium thermodynamics and DDPM/DDIM through LDM, DiT, and SD3 (`3/8` read).
 
 ---
@@ -53,9 +56,12 @@ paper_reading/
 │   ├── 05-memory-reasoning-and-graphs/
 │   ├── 06-scaling-systems-and-llms/
 │   ├── 07-generative-models-and-diffusion/
-│   └── 08-speech-and-multimodal/
+│   ├── 08-speech-and-multimodal/
+│   ├── 09-recommendation-systems/
+│   └── 10-search-and-ranking/
 ├── reading-lists/                             # Curated curricula & progress checklists
 │   ├── ilya-sutskever-30.md
+│   ├── recsys-and-search-ranking.md
 │   └── generative-diffusion.md
 ├── concepts/                                  # Reusable math & architecture concept notes
 ├── templates/                                 # Standard Markdown template for new papers
