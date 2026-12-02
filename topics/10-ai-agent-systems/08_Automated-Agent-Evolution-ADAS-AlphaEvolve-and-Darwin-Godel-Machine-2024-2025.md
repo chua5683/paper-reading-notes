@@ -39,7 +39,7 @@ These three milestones launched the modern era of **code-level evolutionary self
 ## ⛓️ Connections & Further Reading
 * **Manual Harness Foundations It Automates:** [07 — SWE-agent, Context & Harness Engineering](./07_SWE-Agent-Context-and-Harness-Engineering-2024-2026.md), [03 — Generative Agents & Voyager](./03_Generative-Agents-and-Voyager-2023.md)
 * **Next Step (Weight-Level Self-Evolution):** [09 — Weight & Experience Self-Improvement: AZR, SEAL & Self-Consolidation (2025–2026)](./09_Weight-and-Experience-Self-Improvement-AZR-SEAL-and-Self-Consolidation-2025-2026.md)
-* **2026 Frontier Follow-Ups:** [10 — 2026 RSI Frontier: GEA, AIDE², Skill∞ & Certified Safety Gates](./10_2026-Frontier-RSI-Group-Evolution-AIDE2-SkillInf-and-Safety-Gates-2026.md)
+* **2026 Follow-Ups:** [10 — Group-Evolving Agents (GEA), AIDE², Skill∞ & SEA Certificates](./10_Group-Evolving-Agents-AIDE2-SkillInf-and-SEA-Certificates-2026.md)
 
 ---
 

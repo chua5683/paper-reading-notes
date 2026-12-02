@@ -40,7 +40,7 @@ By 2026, researchers recognized that pure prompt/memory-based self-evolution hit
 ## ⛓️ Connections & Further Reading
 * **Non-Parametric Memory Baseline:** [05 — Agent Memory Systems: MemGPT, A-MEM & Mem0](./05_Agent-Memory-MemGPT-A-MEM-and-Mem0-2023-2025.md)
 * **Code-Level Evolution Counterpart:** [08 — Automated Agent Evolution: ADAS, AlphaEvolve & DGM](./08_Automated-Agent-Evolution-ADAS-AlphaEvolve-and-Darwin-Godel-Machine-2024-2025.md)
-* **2026 Swarm RSI, Forgetting & Safety Gates:** [10 — 2026 RSI Frontier: GEA, AIDE², Skill∞ & Certified Safety Gates](./10_2026-Frontier-RSI-Group-Evolution-AIDE2-SkillInf-and-Safety-Gates-2026.md)
+* **2026 Swarm RSI, Forgetting & Safety Gates:** [10 — 2026 RSI Frontier: GEA, AIDE², Skill∞ & Certified Safety Gates](./10_Group-Evolving-Agents-AIDE2-SkillInf-and-SEA-Certificates-2026.md)
 
 ---
 

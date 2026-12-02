@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: FlashAttention-4, DeepSeek mHC & Engram Conditional Memory (2026)"
+title: "FlashAttention-4, DeepSeek mHC & Engram Conditional Memory (2026)"
 authors: ["Ted Dao", "Tri Dao", "Zhenda Xie", "DeepSeek-AI", "et al."]
 year: 2026
 venue: "arXiv (Dec 2025 – Mar 2026)"
 url: "https://arxiv.org/abs/2603.05451"
 topic: "03-attention-and-transformers"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["transformer", "flashattention-4", "mhc", "engram", "deepseek", "sparse-attention", "2026-frontier"]
+tags: ["transformer", "flashattention-4", "mhc", "engram", "deepseek", "sparse-attention", "2026"]
 ---
 
-# 2026 Frontier: FlashAttention-4, DeepSeek mHC & Engram Conditional Memory (2026)
+# FlashAttention-4, DeepSeek mHC & Engram Conditional Memory (2026)
 
 > **Key Papers:** *FlashAttention-4* ([arXiv:2603.05451](https://arxiv.org/abs/2603.05451), Dao et al., Mar 2026) | *mHC: Manifold-Constrained Hyper-Connections* ([arXiv:2512.24880](https://arxiv.org/abs/2512.24880), DeepSeek-AI, Dec 2025/2026) | *Engram: Conditional Memory via Scalable Lookup* ([arXiv:2601.07372](https://arxiv.org/abs/2601.07372), DeepSeek-AI & PKU, Jan 2026)
 
@@ -34,7 +34,7 @@ After years of relative stability in the standard Pre-LN Transformer block, **20
 
 ## ⛓️ Connections & Further Reading
 * **Foundational Transformer & Residual Roots:** [02 — Attention Is All You Need](./02_Attention-Is-All-You-Need-2017.md), [04 — Identity Mappings in ResNets](../04-vision-speech-and-perception/04_Identity-Mappings-in-ResNets-2016.md)
-* **Linear-Recurrent Hybrids:** [Topic 02 — Mamba-3 & Gated DeltaNet](../02-sequence-modeling-and-rnns/07_2026-Frontier-Linear-Recurrence-Mamba3-Gated-DeltaNet-and-TTT-2025-2026.md)
+* **Linear-Recurrent Hybrids:** [Topic 02 — Mamba-3 & Gated DeltaNet](../02-sequence-modeling-and-rnns/07_Mamba3-Gated-DeltaNet-and-Test-Time-Training-2025-2026.md)
 
 ---
 

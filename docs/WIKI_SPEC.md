@@ -37,10 +37,10 @@ paper_reading/
 
 ## 📝 Page Schema Specifications
 
-All generated files in the `/wiki` directory must adhere strictly to these schemas.
+All generated notes under `topics/` and `concepts/` must adhere strictly to these schemas.
 
-### 1. Paper Page Schema (`/wiki/papers/`)
-Filename format: `[Short-Title-Or-Year].md` (e.g., `LDM-2022.md`)
+### 1. Paper Note Schema (`topics/<NN-topic-slug>/`)
+Filename format: `NN_<Descriptive-Model-or-Topic-Name>-<Year>.md` (e.g., `04_FlashAttention4-DeepSeek-mHC-and-Engram-2026.md`), where `NN_` is the two-digit reading-order prefix (`01_`–`99_`) and the title slug starts with the model, method, or topic name — **never** a leading year such as `04_2026-...md`. Enforced by `scripts/validate_repo.py`.
 
 ```markdown
 ---
@@ -69,8 +69,8 @@ A 2-3 sentence high-level summary of what this paper achieved.
 * Mention training resource requirements, latent space distortion artifacts, or downstream evaluation bottlenecks.
 ```
 
-### 2. Concept Page Schema (`/wiki/concepts/`)
-Filename format: `[Concept-Name].md` (e.g., `Classifier-Free-Guidance.md`)
+### 2. Concept Page Schema (`concepts/`)
+Filename format: `<Concept-Name>.md` (e.g., `Classifier-Free-Guidance.md`)
 
 ```markdown
 ---

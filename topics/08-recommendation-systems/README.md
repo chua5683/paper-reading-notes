@@ -26,7 +26,7 @@
 | 09 | 2024 | *Wukong: Towards a Scaling Law for Large-Scale Recommendation* | Zhang et al. (Meta AI) | `[ ]` | [Read Note](./09_Meta-Wukong-Scaling-Law-2024.md) |
 | 10 | 2025 | *OneRec: Unifying Retrieve and Rank with Generative Recommender & Iterative Preference Alignment* | Deng, Zhou et al. (Kuaishou) | `[ ]` | [Read Note](./10_Kuaishou-OneRec-2025.md) |
 | 11 | 2024–25 | *Notable Industry Engineering Blogs* (Netflix Foundation Model, Meta Andromeda, LinkedIn LiGNN, Eugene Yan) | Netflix, Meta, LinkedIn, Eugene Yan | `[ ]` | [Read Digest](./11_Industry-Blogs-RecSys-2024-2025.md) |
-| 12 | 2026 | **2026 Frontier:** *OneRec-V2 (8B Lazy Decoder), PinRec, GainReason & Conversational RecSys* | Kuaishou, Pinterest et al. | `[ ]` | [Read Note](./12_2026-Frontier-OneRecV2-PinRec-Reasoning-and-Conversational-RecSys-2026.md) |
+| 12 | 2026 | *OneRec-V2 (8B Lazy Decoder), PinRec, GainReason & Conversational RecSys* | Kuaishou, Pinterest et al. | `[ ]` | [Read Note](./12_OneRecV2-PinRec-Reasoning-and-Conversational-RecSys-2026.md) |
 
 ---
 

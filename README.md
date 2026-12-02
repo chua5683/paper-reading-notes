@@ -5,7 +5,7 @@ A structured, topic-organized personal knowledge base of AI/ML research paper no
 Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTION.md` → `01_...`, `02_...`, ...) so you can read any field straight from top to bottom.
 
 > **Current Collection:** **77 papers & industry digests** across **11 balanced topics** + **11 field evolution guides** + **5 concept deep-dives**  
-> **Curated Curricula:** [🚀 2026 Frontier](./reading-lists/frontier-2026.md) | [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [AI Safety & Guardrails](./reading-lists/ai-safety-and-guardrails.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
+> **Curated Curricula:** [Recent 2026 Papers](./reading-lists/recent-2026-papers.md) | [Ilya Sutskever's Top 30](./reading-lists/ilya-sutskever-30.md) | [RecSys & Search Ranking](./reading-lists/recsys-and-search-ranking.md) | [AI Agent Systems](./reading-lists/ai-agent-systems.md) | [AI Safety & Guardrails](./reading-lists/ai-safety-and-guardrails.md) | [Generative Diffusion](./reading-lists/generative-diffusion.md)
 
 ---
 
@@ -29,7 +29,7 @@ Every topic directory is prefixed in **recommended reading order** (`00_EVOLUTIO
 
 ## 📋 Curated Reading Lists
 
-* **[🚀 2026 Frontier Across All 11 Topics](./reading-lists/frontier-2026.md)** — Web-verified 2026 breakthroughs spanning every field (`0/11` read).
+* **[Recent 2026 Papers Across All 11 Topics](./reading-lists/recent-2026-papers.md)** — Web-verified 2026 breakthroughs spanning every field (`0/11` read).
 * **[Ilya Sutskever's Top 30 Papers (LLM & GenAI)](./reading-lists/ilya-sutskever-30.md)** — Complete 30-item checklist (`0/30` read) with suggested 5-phase study order.
 * **[Recommendation Systems & Search Ranking](./reading-lists/recsys-and-search-ranking.md)** — 21 seminal & 2022–2026 frontier papers and industry engineering blogs (`0/21` read).
 * **[AI Agent Systems](./reading-lists/ai-agent-systems.md)** — 10 modules covering ReAct, Agentic RAG, Memory, Multi-Agent/OSWorld, Context & Harness Engineering, and **2024–2026 RSI / Self-Evolving Agents** (`0/10` read).
@@ -67,7 +67,7 @@ paper_reading/
 │   ├── 10-ai-agent-systems/
 │   └── 11-ai-safety-guardrails-and-red-teaming/
 ├── reading-lists/                                  # Curated curricula & progress checklists
-│   ├── frontier-2026.md
+│   ├── recent-2026-papers.md
 │   ├── ilya-sutskever-30.md
 │   ├── recsys-and-search-ranking.md
 │   ├── ai-agent-systems.md

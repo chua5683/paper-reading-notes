@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Active Omni-Modal Perception, Embodied VLA & Portable Speech (2026)"
+title: "OmniAgent Active Perception, HALO Embodied VLA & Portable Speech (2026)"
 authors: ["Quanxin Shou et al.", "ICML 2026 & ICLR 2026 Authors"]
 year: 2026
 venue: "ICLR 2026 & ICML 2026"
 url: "https://icml.cc/"
 topic: "04-vision-speech-and-perception"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["vision", "speech", "omni-modal", "active-perception", "vla", "icml-2026", "2026-frontier"]
+tags: ["vision", "speech", "omni-modal", "active-perception", "vla", "icml-2026", "2026"]
 ---
 
-# 2026 Frontier: Active Omni-Modal Perception, Embodied VLA & Portable Speech (2026)
+# OmniAgent Active Perception, HALO Embodied VLA & Portable Speech (2026)
 
 > **Key 2026 Papers:** *OmniAgent: Native Active Perception as Reasoning for Omni-Modal Understanding* (ICML 2026) | *HALO: Unified Vision-Language-Action Model for Embodied Multimodal CoT* (ICML 2026) | *Modality Interaction via Partial Information Decomposition (Sensory PID)* (ICML 2026) | *Speech-Omni-Lite: Portable Speech Interfaces for VLMs* (arXiv 2026) | *V-SONAR: Unified Vision-Language Concept Space* (ICLR 2026)
 
@@ -33,7 +33,7 @@ Passive "feed every frame and audio spectrogram into one giant context window" p
 
 ## ⛓️ Connections & Further Reading
 * **Foundational Perception Roots:** [02 — AlexNet](./02_AlexNet-2012.md), [06 — Deep Speech 2](./06_Deep-Speech-2-2015.md)
-* **World Models & Embodied Safety:** [Topic 07 — FlowWM](../07-generative-models-and-diffusion/05_2026-Frontier-One-Step-MeanFlow-Diffusion-LMs-and-World-Models-2026.md), [Topic 11 — 2026 Embodied Guardrail Audits](../11-ai-safety-guardrails-and-red-teaming/06_2026-Frontier-Tool-Update-Attacks-Closed-Loop-Guardrails-and-Embodied-Safety-2026.md)
+* **World Models & Embodied Safety:** [Topic 07 — FlowWM](../07-generative-models-and-diffusion/05_Improved-MeanFlow-FS-DFM-and-FlowWM-2026.md), [Topic 11 — 2026 Embodied Guardrail Audits](../11-ai-safety-guardrails-and-red-teaming/06_Tool-Update-Attacks-Closed-Loop-Guardrails-and-Embodied-Safety-2026.md)
 
 ---
 

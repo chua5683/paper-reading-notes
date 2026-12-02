@@ -47,11 +47,13 @@ def validate() -> int:
         actual_nums = []
         for note in notes:
             total_notes += 1
-            m = re.match(r"^(\d{2})_", note.name)
+            m = re.match(r"^(\d{2})_(.+)\.md$", note.name)
             if not m:
                 errors.append(f"BAD FILENAME (missing NN_ prefix): {note.relative_to(BASE_DIR)}")
             else:
                 actual_nums.append(int(m.group(1)))
+                if re.match(r"^20\d{2}-", m.group(2)):
+                    errors.append(f"INCONSISTENT FILENAME (starts with year instead of title): {note.relative_to(BASE_DIR)}")
 
             text = note.read_text(encoding="utf-8")
             fm_match = TOPIC_FM_RE.search(text)

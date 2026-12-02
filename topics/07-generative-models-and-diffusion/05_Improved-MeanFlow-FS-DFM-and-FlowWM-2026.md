@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: One-Step MeanFlow, Few-Step Diffusion LMs & Feature-Space World Models (2026)"
+title: "Improved MeanFlow (1-Step), Few-Step Diffusion LMs (FS-DFM) & FlowWM World Models (2026)"
 authors: ["Zhengyang Geng", "J. Zico Kolter", "Kaiming He", "Amin Karimi Monsefi", "Apple ML Research", "et al."]
 year: 2026
 venue: "ICLR 2026 & arXiv (2025–2026)"
 url: "https://arxiv.org/"
 topic: "07-generative-models-and-diffusion"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["generative-models", "meanflow", "one-step-generation", "diffusion-language-models", "flow-matching", "world-models", "2026-frontier"]
+tags: ["generative-models", "meanflow", "one-step-generation", "diffusion-language-models", "flow-matching", "world-models", "2026"]
 ---
 
-# 2026 Frontier: One-Step MeanFlow, Few-Step Diffusion LMs & Feature-Space World Models (2026)
+# Improved MeanFlow (1-Step), Few-Step Diffusion LMs (FS-DFM) & FlowWM World Models (2026)
 
 > **Key 2025–2026 Papers:** *Improved Mean Flows (iMF)* (Geng, Kolter, Kaiming He et al.) & *Rectified MeanFlow* | *FS-DFM: Few-Step Discrete Flow-Matching Language Models* (Apple ML Research, ICLR 2026) & *FlowLM* / *MoE-FM* | *FlowWM: Flow Matching in Feature Space for Stochastic World Modeling* (2026)
 
@@ -32,7 +32,7 @@ Following [DiT](./03_DiT-2023.md) and [SD3 Rectified Flow](./04_SD3-2024.md), **
 
 ## ⛓️ Connections & Further Reading
 * **Foundations in This Topic:** [02 — LDM](./02_LDM-2022.md), [03 — DiT](./03_DiT-2023.md), [04 — SD3 Rectified Flow](./04_SD3-2024.md)
-* **Embodied Perception Companion:** [Topic 04 — HALO & OmniAgent (ICML 2026)](../04-vision-speech-and-perception/07_2026-Frontier-Omni-Modal-Active-Perception-VLA-and-Speech-2026.md)
+* **Embodied Perception Companion:** [Topic 04 — HALO & OmniAgent (ICML 2026)](../04-vision-speech-and-perception/07_OmniAgent-HALO-VLA-and-Speech-Omni-2026.md)
 
 ---
 

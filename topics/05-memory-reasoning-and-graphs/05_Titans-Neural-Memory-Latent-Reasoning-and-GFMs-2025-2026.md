@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Neural Long-Term Memory (Titans/MIRAS), Latent Reasoning & Graph Foundation Models (2025–2026)"
+title: "Titans Neural Memory, Latent Reasoning (COCONUT/RiM) & Graph Foundation Models (2025–2026)"
 authors: ["Ali Behrouz", "Vahab Mirrokni", "Berdoz et al.", "Google Research", "ICML 2026 Authors"]
 year: 2026
 venue: "ICML 2026 & arXiv (2025–2026)"
 url: "https://arxiv.org/abs/2501.00663"
 topic: "05-memory-reasoning-and-graphs"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["neural-memory", "titans", "miras", "latent-reasoning", "coconut", "graph-foundation-models", "2026-frontier"]
+tags: ["neural-memory", "titans", "miras", "latent-reasoning", "coconut", "graph-foundation-models", "2026"]
 ---
 
-# 2026 Frontier: Neural Long-Term Memory (Titans/MIRAS), Latent Reasoning & Graph Foundation Models (2025–2026)
+# Titans Neural Memory, Latent Reasoning (COCONUT/RiM) & Graph Foundation Models (2025–2026)
 
 > **Key Papers:** *Titans: Learning to Memorize at Test Time* ([arXiv:2501.00663](https://arxiv.org/abs/2501.00663), Behrouz et al., Google Research) & *MIRAS* / *Proteus* (2026) | *COCONUT* & *Reasoning in Memory (RiM)* (2026) | *Reasoning Structure of LLMs* ([arXiv:2606.03883](https://arxiv.org/abs/2606.03883), ICML 2026) | *GraphBFF*, *R-GFM* & *G-reasoner* (2026)
 

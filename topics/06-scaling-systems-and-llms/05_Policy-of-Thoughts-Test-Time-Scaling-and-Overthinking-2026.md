@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Test-Time Training (PoT), Reasoning Scaling Regimes & Overthinking (2026)"
+title: "Policy of Thoughts (Online Test-Time RL), Reasoning Regimes & Overthinking (2026)"
 authors: ["Jiao et al.", "Hariri et al.", "Berdoz et al."]
 year: 2026
 venue: "ICML 2026 & arXiv (Jan–Aug 2026)"
 url: "https://arxiv.org/abs/2601.20379"
 topic: "06-scaling-systems-and-llms"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["scaling-laws", "test-time-compute", "test-time-training", "grpo", "overthinking", "reasoning", "2026-frontier"]
+tags: ["scaling-laws", "test-time-compute", "test-time-training", "grpo", "overthinking", "reasoning", "2026"]
 ---
 
-# 2026 Frontier: Test-Time Training (PoT), Reasoning Scaling Regimes & Overthinking (2026)
+# Policy of Thoughts (Online Test-Time RL), Reasoning Regimes & Overthinking (2026)
 
 > **Key Papers:** *Policy of Thoughts (PoT): Scaling Test-Time Training via Online Policy Evolution* ([arXiv:2601.20379](https://arxiv.org/abs/2601.20379), Jan 2026) | *Reasoning Structure of Large Language Models* ([arXiv:2606.03883](https://arxiv.org/abs/2606.03883), ICML 2026) | *Test-Time Scaling in Reasoning LLMs: Inference Regimes, Evaluation, and Reproducibility* ([arXiv:2608.04001](https://arxiv.org/abs/2608.04001), Aug 2026) | *When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling* (2026)
 
@@ -32,7 +32,7 @@ In 2024–2025, test-time scaling meant letting a frozen reasoning model generat
 
 ## ⛓️ Connections & Further Reading
 * **Pretraining Scaling Roots:** [02 — Kaplan Scaling Laws](./02_Scaling-Laws-for-Neural-Language-Models-2020.md), [04 — Chinchilla](./04_Chinchilla-Compute-Optimal-LLMs-2022.md)
-* **Theoretical Unification:** [Topic 01 — Conditional Kolmogorov Complexity Scaling](../01-foundations-and-information-theory/07_2026-Frontier-Compression-MDL-SLT-and-Kolmogorov-Scaling-2025-2026.md)
+* **Theoretical Unification:** [Topic 01 — Conditional Kolmogorov Complexity Scaling](../01-foundations-and-information-theory/07_Trajectory-MDL-SLT-and-Kolmogorov-Scaling-2025-2026.md)
 * **Persistent Weight Self-Adaptation:** [Topic 10 — SEAL & Self-Consolidation](../10-ai-agent-systems/09_Weight-and-Experience-Self-Improvement-AZR-SEAL-and-Self-Consolidation-2025-2026.md)
 
 ---

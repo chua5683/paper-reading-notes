@@ -13,7 +13,7 @@
 | 03 | 2023–25 | **Open Guardrails & Firewalls** | *Llama Guard 1–4*, *LlamaFirewall* (2025), *ShieldGemma 1–2* (2024–25), *WildGuard* (2024) & *NeMo Guardrails* (2023) | `[ ]` | [Read Note](./03_Guardrail-Models-Llama-Guard-ShieldGemma-WildGuard-2023-2025.md) |
 | 04 | 2024–26 | **Frontier Safety Classifiers** | Anthropic *Constitutional Classifiers* (2025) & *Constitutional Classifiers++* (2026), OpenAI *Deliberative Alignment* (2024) | `[ ]` | [Read Note](./04_Constitutional-Classifiers-and-Deliberative-Alignment-2024-2026.md) |
 | 05 | 2023–25 | **Agent Security by Design** | *Indirect Prompt Injection* (2023), *Instruction Hierarchy* (2024), *AgentDojo* (2024) & DeepMind *CaMeL* (2025) | `[ ]` | [Read Note](./05_Agent-Safety-Prompt-Injection-and-CaMeL-2023-2025.md) |
-| 06 | 2026 | **2026 Frontier Security** | *ETUDE* Tool-Update Supply-Chain Attacks, *ESPI* Email Exploits, *TRIAD* Plan Remediation, *EVOLVE* Audited Guardrails & Embodied Safety | `[ ]` | [Read Note](./06_2026-Frontier-Tool-Update-Attacks-Closed-Loop-Guardrails-and-Embodied-Safety-2026.md) |
+| 06 | 2026 | **Tool-Update & Closed-Loop Guardrails** | *ETUDE* Tool-Update Supply-Chain Attacks, *ESPI* Email Exploits, *TRIAD* Plan Remediation, *EVOLVE* Audited Guardrails & Embodied Safety | `[ ]` | [Read Note](./06_Tool-Update-Attacks-Closed-Loop-Guardrails-and-Embodied-Safety-2026.md) |
 
 ---
 

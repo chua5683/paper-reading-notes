@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Agentic Search (Agentic-R / AgentIR), Deep Research IR & Production ColPali (2026)"
+title: "Agentic Search (Agentic-R / AgentIR), Deep Research IR & Production ColPali (2026)"
 authors: ["Qingyao Ai", "Microsoft Research", "et al."]
 year: 2026
 venue: "arXiv (Jan–Nov 2026)"
 url: "https://arxiv.org/abs/2603.04384"
 topic: "09-search-and-ranking"
-reading_list: ["recsys-and-search-ranking", "frontier-2026"]
+reading_list: ["recsys-and-search-ranking", "recent-2026-papers"]
 status: "to-read"
-tags: ["search", "ranking", "agentic-search", "agentir", "deep-research", "colpali", "multimodal-ir", "2026-frontier"]
+tags: ["search", "ranking", "agentic-search", "agentir", "deep-research", "colpali", "multimodal-ir", "2026"]
 ---
 
-# 2026 Frontier: Agentic Search (Agentic-R / AgentIR), Deep Research IR & Production ColPali (2026)
+# Agentic Search (Agentic-R / AgentIR), Deep Research IR & Production ColPali (2026)
 
 > **Key 2026 Papers:** *Agentic-R* ([arXiv:2601.11888](https://arxiv.org/abs/2601.11888), Jan 2026) | *Agentic Conversational Search* ([arXiv:2601.13115](https://arxiv.org/abs/2601.13115), Jan 2026) | *Revisiting Text Ranking in Deep Research* ([arXiv:2602.21456](https://arxiv.org/abs/2602.21456), Feb 2026) | *AgentIR: Reasoning-Aware Retrieval* ([arXiv:2603.04384](https://arxiv.org/abs/2603.04384), Mar 2026) | *Marco DeepResearch* ([arXiv:2603.28376](https://arxiv.org/abs/2603.28376), Mar 2026) | *Agentic Memory Management as IR* ([arXiv:2610.32464](https://arxiv.org/abs/2610.32464), Oct 2026) | *Production ColPali Multi-Vector Scaling* ([arXiv:2611.17726](https://arxiv.org/abs/2611.17726), Nov 2026)
 

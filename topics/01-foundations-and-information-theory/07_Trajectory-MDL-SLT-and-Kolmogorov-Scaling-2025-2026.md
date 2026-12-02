@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Compression, MDL, Singular Learning Theory & Kolmogorov Scaling (2025–2026)"
+title: "Trajectory MDL, Singular Learning Theory & Kolmogorov Scaling (2025–2026)"
 authors: ["Lincen Yang", "Jun Wan", "Zhixuan Pan", "et al."]
 year: 2026
 venue: "ICLR 2026, NeurIPS & arXiv (2025–2026)"
 url: "https://arxiv.org/abs/2610.21376"
 topic: "01-foundations-and-information-theory"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["information-theory", "mdl", "kolmogorov-complexity", "singular-learning-theory", "scaling-laws", "2026-frontier"]
+tags: ["information-theory", "mdl", "kolmogorov-complexity", "singular-learning-theory", "scaling-laws", "2026"]
 ---
 
-# 2026 Frontier: Compression, MDL, Singular Learning Theory & Kolmogorov Scaling (2025–2026)
+# Trajectory MDL, Singular Learning Theory & Kolmogorov Scaling (2025–2026)
 
 > **Key Papers:** *Does Compression Imply Generalization? A Minimum Description Length Perspective* ([arXiv:2610.21376](https://arxiv.org/abs/2610.21376), Yang et al., Oct 2026) | *Compressibility Measures Complexity: MDL Meets Singular Learning Theory* ([arXiv:2510.12077](https://arxiv.org/abs/2510.12077), Oct 2025) | *Bridging Kolmogorov Complexity and Deep Learning* ([arXiv:2509.22445](https://arxiv.org/abs/2509.22445), ICLR 2026) | *Unifying Two Types of Scaling Laws via Conditional Kolmogorov Complexity* ([arXiv:2501.06802](https://arxiv.org/abs/2501.06802), 2025)
 
@@ -29,7 +29,7 @@ Classic MDL and Kolmogorov complexity ([03](./03_MDL-Tutorial-Grunwald-2004.md)�
 
 ## ⛓️ Connections & Further Reading
 * **Foundations in This Topic:** [03 — MDL Tutorial](./03_MDL-Tutorial-Grunwald-2004.md), [04 — Hinton & van Camp MDL](./04_Keeping-Neural-Networks-Simple-MDL-1993.md), [05 — Kolmogorov Complexity](./05_Kolmogorov-Complexity-and-Algorithmic-Randomness-2017.md)
-* **Empirical Test-Time Scaling Counterpart:** [Topic 06 — 2026 Test-Time Scaling & Policy of Thoughts](../06-scaling-systems-and-llms/05_2026-Frontier-Test-Time-Training-Reasoning-Regimes-and-Overthinking-2026.md)
+* **Empirical Test-Time Scaling Counterpart:** [Topic 06 — 2026 Test-Time Scaling & Policy of Thoughts](../06-scaling-systems-and-llms/05_Policy-of-Thoughts-Test-Time-Scaling-and-Overthinking-2026.md)
 
 ---
 

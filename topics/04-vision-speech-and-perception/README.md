@@ -14,7 +14,7 @@
 | 04 | 2016 | *Identity Mappings in Deep Residual Networks (ResNet v2)* | He, Zhang, Ren, Sun | `[ ]` | [Read Note](./04_Identity-Mappings-in-ResNets-2016.md) |
 | 05 | 2015 | *Multi-Scale Context Aggregation by Dilated Convolutions* | Yu & Koltun | `[ ]` | [Read Note](./05_Dilated-Convolutions-2015.md) |
 | 06 | 2015 | *Deep Speech 2: End-to-End Speech Recognition in English and Mandarin* | Amodei, Catanzaro et al. | `[ ]` | [Read Note](./06_Deep-Speech-2-2015.md) |
-| 07 | 2026 | **2026 Frontier:** *OmniAgent Active Perception, HALO VLA, Sensory PID & Speech-Omni-Lite* | ICLR/ICML 2026 Authors | `[ ]` | [Read Note](./07_2026-Frontier-Omni-Modal-Active-Perception-VLA-and-Speech-2026.md) |
+| 07 | 2026 | *OmniAgent Active Perception, HALO VLA, Sensory PID & Speech-Omni-Lite* | ICLR/ICML 2026 Authors | `[ ]` | [Read Note](./07_OmniAgent-HALO-VLA-and-Speech-Omni-2026.md) |
 
 ---
 

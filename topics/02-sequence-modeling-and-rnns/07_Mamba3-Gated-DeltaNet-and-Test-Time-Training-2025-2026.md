@@ -1,16 +1,16 @@
 ---
-title: "2026 Frontier: Linear Recurrence — Mamba-3, Gated DeltaNet & Practical Test-Time Training (2025–2026)"
+title: "Mamba-3, Gated DeltaNet & Practical Test-Time Training (2025–2026)"
 authors: ["Aaryan Lahoti", "Tri Dao", "Albert Gu", "Songlin Yang", "et al."]
 year: 2026
 venue: "ICLR 2026 & arXiv (2025–2026)"
 url: "https://arxiv.org/abs/2603.15569"
 topic: "02-sequence-modeling-and-rnns"
-reading_list: ["frontier-2026"]
+reading_list: ["recent-2026-papers"]
 status: "to-read"
-tags: ["sequence-modeling", "mamba-3", "ssm", "gated-deltanet", "linear-attention", "ttt", "2026-frontier"]
+tags: ["sequence-modeling", "mamba-3", "ssm", "gated-deltanet", "linear-attention", "ttt", "2026"]
 ---
 
-# 2026 Frontier: Linear Recurrence — Mamba-3, Gated DeltaNet & Practical Test-Time Training (2025–2026)
+# Mamba-3, Gated DeltaNet & Practical Test-Time Training (2025–2026)
 
 > **Key Papers:** *Mamba-3* ([arXiv:2603.15569](https://arxiv.org/abs/2603.15569), Lahoti et al., ICLR 2026) | *Gated DeltaNet & Hybrid Linear–Attention Stacks* (Qwen3-Next, Kimi Linear) | *FlashLinearAttention* | *In-Place TTT & Modular TTT* (2026)
 
@@ -31,7 +31,7 @@ Recurrent sequence modeling has roared back to the frontier in **2025–2026**�
 
 ## ⛓️ Connections & Further Reading
 * **Classic Recurrent Roots:** [02 — Understanding LSTM Networks](./02_Understanding-LSTM-Networks-2015.md)
-* **Attention & Memory Counterparts:** [Topic 03 — FlashAttention-4, mHC & Engram](../03-attention-and-transformers/04_2026-Frontier-FlashAttention4-mHC-and-Engram-2026.md), [Topic 05 — Titans & MIRAS](../05-memory-reasoning-and-graphs/05_2026-Frontier-Neural-Memory-Titans-Latent-Reasoning-and-GFMs-2025-2026.md)
+* **Attention & Memory Counterparts:** [Topic 03 — FlashAttention-4, mHC & Engram](../03-attention-and-transformers/04_FlashAttention4-DeepSeek-mHC-and-Engram-2026.md), [Topic 05 — Titans & MIRAS](../05-memory-reasoning-and-graphs/05_Titans-Neural-Memory-Latent-Reasoning-and-GFMs-2025-2026.md)
 
 ---
 
